@@ -1,1 +1,1 @@
-In the config file you can disable all mixins/fixe/optimization one by one
+In the config file you can disable all mixins one by one
