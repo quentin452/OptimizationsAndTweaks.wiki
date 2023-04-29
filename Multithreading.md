@@ -5,7 +5,8 @@
 * Leaf decay,
 * Do fire tick,
 * Liquid Tick,
-* Chunk Populating(such as dungeons,structures....,
+* Chunk Populating ,such as dungeons,structures....,
+* Lightning engine,
 * Mob AI TAsk,(disabled by default : buggy)
 * Mob Entity Update,(disabled by default : buggy)
 
