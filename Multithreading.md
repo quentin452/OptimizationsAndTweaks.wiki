@@ -6,7 +6,7 @@
 * Do fire tick,
 * Liquid Tick,
 * Chunk Populating ,such as dungeons,structures....,
-* Lightning engine,(especially for CPU usage)
+* Lightning bolt,
 * Mob AI TAsk,
 * Mob Entity Update,
 
