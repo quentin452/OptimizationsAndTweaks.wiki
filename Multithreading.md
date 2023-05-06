@@ -1,24 +1,21 @@
 # **Multithreaded features**
 
+# Important
+
 * numberofcpus
 * batchsize
 
+# Features (Seem to be stable and work in gmae)
+
 * enableMixinBlockCHunkUpdate
 * enableMixinChunkPopulating
-* enableMixinEntitiesRendering
 * enableMixinEntitiesTick
 * enableMixinEntityAITask
-* enableMixinEntityLightningBolt
 * enableMixinEntitySpawning
 * enableMixinEntityUpdate
-* enableMixinExplosions
-* enableMixinFallBlocksTick
 * enableMixinFireTick
-* enableMixinGUIHUD
 * enableMixinGrowthSpreading
-* enableMixinHUDCaching
 * enableMixinLeafDecay
-* enableMixinLiquidRendering
 * enableMixinMultithreadedSkyLightning
 * enableMixinParticle
 * enableMixinTileEntities
@@ -26,5 +23,13 @@
 * enableMixinWorldTick
 * enableMixinWorldgen
 * enableMixinliquidTick
+
+# Experimental (not finished, or not properly tested)
+
+* enableMixinEntitiesRendering
+* enableMixinEntityLightningBolt
+* enableMixinExplosions* enableMixinFallBlocksTick
+* enableMixinGUIHUD* enableMixinHUDCaching
+* enableMixinLiquidRendering
 
  thread pool in parallel. This can improve server performance on systems with multiple cores.
