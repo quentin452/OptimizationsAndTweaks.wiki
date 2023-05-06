@@ -7,7 +7,7 @@
 
 ## Features (Seem to be stable and work in game)
 
-# aiming on FPS optimizations
+- aiming on FPS optimizations
 
 * enableMixinBlockCHunkUpdate
 * enableMixinChunkPopulating
