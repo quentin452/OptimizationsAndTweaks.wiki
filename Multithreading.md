@@ -44,7 +44,3 @@
 * enableMixinEntityLightningBolt
 * enableMixinExplosions
 * enableMixinFallBlocksTick
-
-# NOTE : 
-
-* thread pool in parallel. This can improve server performance on systems with multiple cores.
