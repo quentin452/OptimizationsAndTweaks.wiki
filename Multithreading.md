@@ -5,7 +5,7 @@
 * numberofcpus
 * batchsize
 
-# Features (Seem to be stable and work in gmae)
+# Features (Seem to be stable and work in game)
 
 * enableMixinBlockCHunkUpdate
 * enableMixinChunkPopulating
