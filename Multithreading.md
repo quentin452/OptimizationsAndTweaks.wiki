@@ -45,3 +45,4 @@
 * enableMixinEntityLightningBolt
 * enableMixinExplosions
 * enableMixinFallBlocksTick
+* enableMixinGrassSpread
