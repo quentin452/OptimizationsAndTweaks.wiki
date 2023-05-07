@@ -14,7 +14,6 @@
 * enableMixinMultithreadedSkyLightning
 * enableMixinParticle
 * enableMixinTileEntities
-
 * enableMixinWorldgen
 
 # aiming on TPS optimizations
@@ -29,6 +28,7 @@
 * enableMixinEntityUpdate
 * enableMixinFireTick
 * enableMixinGrowthSpreading
+* enableMixinNetworkManager
 
 ## Experimental (not finished, or not properly tested)
 
