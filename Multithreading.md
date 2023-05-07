@@ -42,7 +42,6 @@
 
 # aiming on TPS optimizations
 
-* enableMixinEntityLightningBolt
 * enableMixinExplosions
 * enableMixinFallBlocksTick
 * enableMixinGrassSpread
