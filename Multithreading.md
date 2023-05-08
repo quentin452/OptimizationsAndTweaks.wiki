@@ -22,7 +22,6 @@
 * enableMixinWorldTick
 * enableMixinliquidTick
 * enableMixinTileEntitiesTick
-* enableMixinEntitiesTick
 * enableMixinEntityAITask
 * enableMixinEntitySpawning
 * enableMixinEntityUpdate
