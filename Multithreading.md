@@ -44,3 +44,4 @@
 * enableMixinExplosions
 * enableMixinFallBlocksTick
 * enableMixinGrassSpread
+* enableMixinEntitiesCollision
