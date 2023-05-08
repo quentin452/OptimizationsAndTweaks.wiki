@@ -45,3 +45,4 @@
 * enableMixinFallBlocksTick
 * enableMixinGrassSpread
 * enableMixinEntitiesCollision
+* enableMixinEntitiesUpdateTimeandLight
