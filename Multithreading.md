@@ -37,7 +37,6 @@
 
 * enableMixinEntitiesRendering
 * enableMixinGUIHUD
-* enableMixinHUDCaching
 * enableMixinLiquidRendering
 
 # aiming on TPS optimizations
