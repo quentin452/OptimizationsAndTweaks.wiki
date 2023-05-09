@@ -7,17 +7,12 @@
 
 ## Features (Seem to be stable and work in game)
 
-# aiming on FPS optimizations
-
 * enableMixinBlockCHunkUpdate
 * enableMixinChunkPopulating
 * enableMixinMultithreadedSkyLightning
 * enableMixinParticle
 * enableMixinTileEntities
 * enableMixinWorldgen
-
-# aiming on TPS optimizations
-
 * enableMixinLeafDecay
 * enableMixinWorldTick
 * enableMixinliquidTick
@@ -31,14 +26,9 @@
 
 ## Experimental (not finished, or not properly tested)
 
-# aiming on FPS optimizations
-
 * enableMixinEntitiesRendering
 * enableMixinGUIHUD
 * enableMixinLiquidRendering
-
-# aiming on TPS optimizations
-
 * enableMixinExplosions
 * enableMixinFallBlocksTick
 * enableMixinGrassSpread
