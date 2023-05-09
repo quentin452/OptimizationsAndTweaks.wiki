@@ -7,7 +7,6 @@
 
 ## Features (Seem to be stable and work in game)
 
-* enableMixinBlockCHunkUpdate
 * enableMixinChunkPopulating
 * enableMixinMultithreadedSkyLightning
 * enableMixinParticle
