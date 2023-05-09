@@ -33,3 +33,4 @@
 * enableMixinGrassSpread
 * enableMixinEntitiesCollision
 * enableMixinEntitiesUpdateTimeandLight
+* enableMixinChunkProviderServer
