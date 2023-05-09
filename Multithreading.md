@@ -27,7 +27,6 @@
 * enableMixinEntityUpdate
 * enableMixinFireTick
 * enableMixinGrowthSpreading
-* enableMixinNetworkManager
 * enableMixinWorldUpdateBlocks
 
 ## Experimental (not finished, or not properly tested)
