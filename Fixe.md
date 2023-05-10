@@ -1,7 +1,7 @@
 # **FIXE**
 
-enableMixinGodZillaFix
+    enableMixinGodZillaFix
 * Fix Mobzilla log spam from orespawn by disabling the warning(disabled by default)
 
-enableMixinStatList
+    enableMixinStatList
 * Add a way to debug Registered stat ID in logs
