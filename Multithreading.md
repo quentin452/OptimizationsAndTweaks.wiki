@@ -18,7 +18,6 @@
 * enableMixinTileEntitiesTick
 * enableMixinEntityAITask
 * enableMixinEntitySpawning
-* enableMixinEntityUpdate
 * enableMixinFireTick
 * enableMixinGrowthSpreading
 * enableMixinUpdateBlocks
@@ -34,3 +33,4 @@
 * enableMixinEntitiesCollision
 * enableMixinEntitiesUpdateTimeandLight
 * enableMixinChunkProviderServer
+* enableMixinEntityUpdate
