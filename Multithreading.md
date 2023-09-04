@@ -16,7 +16,6 @@
 * enableMixinWorldTick
 * enableMixinliquidTick
 * enableMixinTileEntitiesTick
-* enableMixinEntityAITask
 * enableMixinEntitySpawning
 * enableMixinFireTick
 * enableMixinGrowthSpreading
