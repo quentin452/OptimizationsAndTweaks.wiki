@@ -7,3 +7,7 @@
 * enableMixinStatList
 
  Add a way to debug Registered stat ID in logs
+
+* enableMixinFixNoSuchMethodException
+
+ Fix spam logs with minefactory reloaded when he is installed with several mods like pam's harvestcraft,highlands etc...(see the mixin to know which mods have this bug []()
