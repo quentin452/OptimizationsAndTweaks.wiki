@@ -10,4 +10,4 @@
 
 * enableMixinFixNoSuchMethodException
 
- Fix spam logs with minefactory reloaded when he is installed with several mods like pam's harvestcraft,highlands etc...(see the mixin to know which mods have this bug []()
+ Fix spam logs with minefactory reloaded when he is installed with several mods like pam's harvestcraft,highlands etc...(see the mixin to know which mods have this bug [here](https://raw.githubusercontent.com/quentin452/Multithreadingandtweaks/master/src/main/java/fr/iamacat/multithreading/mixins/common/minefactoryreloaded/MixinFixNoSuchMethodException.java)
