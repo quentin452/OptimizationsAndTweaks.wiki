@@ -15,4 +15,3 @@
 * enableMixinFixRubberTreesMinefactoryReloadedCascadingWorldgenFix
 
  Fix some cascading worldgen caused by rubber trees from minefactory reloaded (about 75% fix)
-* Fix some cascading worldgen caused by rubber trees from minefactory reloaded (about 75% fix)
