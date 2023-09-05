@@ -19,3 +19,11 @@ Fix some cascading worldgen caused by rubber trees from minefactory reloaded (ab
 # `enableMixinFixWorldGenLakesMetaMinefactoryReloadedCascadingWorldgenFix`
 
 Fix some cascading worldgen caused by lakes from minefactory reloaded
+
+# `enableMixinFixCascadingFromWorldGenPolyGravel`
+
+Fix all cascading worldgen by disabling Poly Gravel from worldgen
+
+# `enableMixinFixCascadingFromShinColleWorldGen`
+
+Fix some cascading worldgen caused by worldgeneration from ShinColle
