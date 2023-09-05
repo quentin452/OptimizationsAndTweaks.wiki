@@ -34,8 +34,8 @@ Fix cascading worldgen caused by ShipwreckGen from Shipwrecks Mod
 
 # `enableMixinFixPamsTreesCascadingWorldgenLag`
 
-Fix cascading worldgen caused by PamTrees from Pam's Harvestcraft Mod
+Fix some cascading worldgen caused by PamTrees from Pam's Harvestcraft Mod
 
 # `enableMixinFixCascadingFromWorldGenSlimeCarnage`
 
-Fix cascading worldgen caused by WorldGenSlimeCarnage from Slime Carnage Mod
+Fix some cascading worldgen caused by WorldGenSlimeCarnage from Slime Carnage Mod
