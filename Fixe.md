@@ -19,7 +19,3 @@ Fix some cascading worldgen caused by rubber trees from minefactory reloaded (ab
 # `enableMixinFixWorldGenLakesMetaMinefactoryReloadedCascadingWorldgenFix`
 
 Fix some cascading worldgen caused by lakes from minefactory reloaded
-
-# `enableMixinFixCascadingworldgenBetweenCofhandothermods`
-
-Fix cascading worldgen between Cofh and other mods like Minefactory Reloaded
