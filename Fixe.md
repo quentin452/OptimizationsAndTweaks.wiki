@@ -14,16 +14,20 @@ Fix spam logs with minefactory reloaded when he is installed with several mods l
 
 # `enableMixinFixRubberTreesMinefactoryReloadedCascadingWorldgenFix`
 
-Fix some cascading worldgen caused by rubber trees from minefactory reloaded (about 75% fix)
+Fix some cascading worldgen caused by rubber trees from minefactory reloaded mod
 
 # `enableMixinFixWorldGenLakesMetaMinefactoryReloadedCascadingWorldgenFix`
 
-Fix some cascading worldgen caused by lakes from minefactory reloaded
+Fix some cascading worldgen caused by lakes from minefactory reloaded mod
 
 # `enableMixinFixCascadingFromWorldGenPolyGravel`
 
-Fix all cascading worldgen by disabling Poly Gravel from worldgen
+Fix all cascading worldgen by disabling Poly Gravel from worldgen from ShinColle Mod
 
 # `enableMixinFixCascadingFromShinColleWorldGen`
 
-Fix some cascading worldgen caused by worldgeneration from ShinColle
+Fix some cascading worldgen caused by worldgeneration from ShinColle Mod
+
+# `enableMixinFixCascadingFromShinColleWorldGen`
+
+Fix some cascading worldgen caused by ShipwreckGen from Shipwrecks Mod
