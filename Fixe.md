@@ -22,15 +22,15 @@ Fix some cascading worldgen caused by lakes from minefactory reloaded mod
 
 # `enableMixinFixCascadingFromWorldGenPolyGravel`
 
-Fix cascading worldgen by disabling Poly Gravel from worldgen from ShinColle Mod
+Fix some cascading worldgen by disabling Poly Gravel from worldgen from ShinColle Mod
 
 # `enableMixinFixCascadingFromShinColleWorldGen`
 
-Fix cascading worldgen caused by worldgeneration from ShinColle Mod
+Fix some cascading worldgen caused by worldgeneration from ShinColle Mod
 
 # `enableMixinFixCascadingFromShinColleWorldGen`
 
-Fix cascading worldgen caused by ShipwreckGen from Shipwrecks Mod
+Fix some cascading worldgen caused by ShipwreckGen from Shipwrecks Mod
 
 # `enableMixinFixPamsTreesCascadingWorldgenLag`
 
