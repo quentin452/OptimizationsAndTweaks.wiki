@@ -5,7 +5,7 @@
 * numberofcpus (Choose the number of your cpus)
 * batchsize (Try highering or lowering this value if you experiment tps/fps lag)
 
-## Experimental
+## Experimental/UNDER DEV 
 
 * enableMixinChunkPopulating
 * enableMixinMultithreadedSkyLightning
