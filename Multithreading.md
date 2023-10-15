@@ -8,12 +8,10 @@
 ## Experimental/UNDER DEV 
 
 * enableMixinChunkPopulating
-* enableMixinMultithreadedSkyLightning
 * enableMixinParticle
 * enableMixinTileEntities
 * enableMixinWorldgen
 * enableMixinLeafDecay
-* enableMixinWorldTick
 * enableMixinliquidTick
 * enableMixinTileEntitiesTick
 * enableMixinEntitySpawning
