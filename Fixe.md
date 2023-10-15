@@ -63,6 +63,6 @@ Fix some cascading worldgen from Steamcraft2 mod
 
 Fix tps lags caused by Leaves from Thaumcraft4
 
-# MixinPatchSpawnerAnimals
+# `MixinPatchSpawnerAnimals`
 
 Should reduce tps lags from SpawnerAnimals class especially on VoidWorld
