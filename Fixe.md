@@ -58,3 +58,7 @@ Fix some cascading worldgen from Pams Harvestcraft mod
 # `MixinFixCascadingFromWorldGenBrassTree`
 
 Fix some cascading worldgen from Steamcraft2 mod
+
+# `MixinPatchBlockMagicalLeavesPerformances`
+
+Fix tps lags caused by Leaves from Thaumcraft4
