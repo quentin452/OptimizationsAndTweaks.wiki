@@ -28,4 +28,3 @@
 * enableMixinEntitiesUpdateTimeandLight
 * enableMixinChunkProviderServer
 * enableMixinEntityUpdate
-* enableMixinPatchSpawnerAnimals
