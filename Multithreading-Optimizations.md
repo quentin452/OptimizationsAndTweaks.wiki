@@ -28,3 +28,8 @@
 * enableMixinEntitiesUpdateTimeandLight
 * enableMixinChunkProviderServer
 * enableMixinEntityUpdate
+
+## Optimizations
+
+* enableMixinPatchSpawnerAnimals
+- Reduce tps lag when you are in VoidWorld and adding Multithreading to it
