@@ -50,23 +50,23 @@ Fix a crash sometimes on world loading caused by OreDictionaryArbiter from Cofh 
 
 Disable initial world chunk load. This makes world load much faster, but in exchange the player may see incomplete chunks (like when teleporting to a new area). ZombieHDGaming taken from https://github.com/quentin452/BattleTowersFixes/blob/1.7.10-backport/src/main/java/mod/acgaming/btfixes/mixin/vanilla/MinecraftServerMixin.java (disabled by default)
 
-# `MixinFixWorldGenPamFruitTree`
+# `enableMixinFixWorldGenPamFruitTree`
 
 Fix some cascading worldgen from Pams Harvestcraft mod
 
 
-# `MixinFixCascadingFromWorldGenBrassTree`
+# `enableMixinFixCascadingFromWorldGenBrassTree`
 
 Fix some cascading worldgen from Steamcraft2 mod
 
-# `MixinPatchBlockMagicalLeavesPerformances`
+# `enableMixinPatchBlockMagicalLeavesPerformances`
 
 Fix tps lags caused by Leaves from Thaumcraft4
 
-# `MixinPatchSpawnerAnimals`
+# `enableMixinPatchSpawnerAnimals`
 
 Should reduce tps lags from SpawnerAnimals class especially on VoidWorld
 
-# `MixinPatchBiomeGenMagicalForest`
+# `enableMixinPatchBiomeGenMagicalForest`
 
 Should reduce tps lags during MagicalForest biome from Thaumcraft4
