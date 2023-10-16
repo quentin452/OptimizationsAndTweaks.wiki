@@ -72,7 +72,3 @@ Should reduce tps lags during generation of MagicalForest biome from Thaumcraft4
 # `enableMixinPatchWorldGenCloudNine`
 
 Should reduce tps lags during generation of WorldGenCloudNine from Kingdom of the Overworld
-
-# `enableMixinPatchGeneratorCloudNine`
-
-Should reduce tps lags during generation of GeneratorCloudNine from Kingdom of the Overworld
