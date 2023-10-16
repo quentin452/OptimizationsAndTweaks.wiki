@@ -69,6 +69,6 @@ Should reduce tps lags from SpawnerAnimals class especially on VoidWorld
 
 Should reduce tps lags during generation of MagicalForest biome from Thaumcraft4
 
-# `enableMixinWorldGenCloudNine`
+# `enableMixinPatchWorldGenCloudNine`
 
 Should reduce tps lags during generation of WorldGenCloudNine from Kingdom of the Overworld
