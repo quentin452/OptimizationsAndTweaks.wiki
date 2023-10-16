@@ -22,7 +22,6 @@
 * enableMixinGUIHUD
 * enableMixinLiquidRendering
 * enableMixinExplosions
-* enableMixinFallBlocksTick
 * enableMixinGrassSpread
 * enableMixinEntitiesCollision
 * enableMixinEntitiesUpdateTimeandLight
