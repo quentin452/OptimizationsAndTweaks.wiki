@@ -75,4 +75,4 @@ Should reduce tps lags during generation of WorldGenCloudNine from Kingdom of th
 
 # `enableMixinPatchGeneratorCloudNine`
 
-Should reduce tps lags during generation of GeneratorCloudNinefrom Kingdom of the Overworld
+Should reduce tps lags during generation of GeneratorCloudNine from Kingdom of the Overworld
