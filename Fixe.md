@@ -76,3 +76,7 @@ Should reduce tps lags during generation of WorldGenCloudNine from Kingdom of th
 # `enableMixinEntityLookHelper`
 
 Micro (tps) optimizations on EntityLookHelper IA
+
+# `enableMixinLeaves`
+
+Greatly reduce tps lags caused by BlockLeaves especially on large modpacks
