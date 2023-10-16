@@ -1,0 +1,29 @@
+# **OPTIMIZATIONS**
+
+# `enableMixinEntityLookHelper`
+
+Micro (tps) optimizations on EntityLookHelper IA
+
+# `enableMixinLeaves`
+
+Greatly reduce tps lags caused by BlockLeaves especially on large modpacks
+
+# `enableMixinPatchBlockMagicalLeavesPerformances`
+
+Fix tps lags caused by Leaves from Thaumcraft4
+
+# `enableMixinPatchSpawnerAnimals`
+
+Should reduce tps lags from SpawnerAnimals class especially on VoidWorld
+
+# `enableMixinPatchBiomeGenMagicalForest`
+
+Should reduce tps lags during generation of MagicalForest biome from Thaumcraft4
+
+# `enableMixinPatchWorldGenCloudNine`
+
+Should reduce tps lags during generation of WorldGenCloudNine from Kingdom of the Overworld
+
+# `enableMixinDisableinitialWorldChunkLoad`
+
+Disable initial world chunk load. This makes world load much faster, but in exchange the player may see incomplete chunks (like when teleporting to a new area). ZombieHDGaming taken from [here](https://github.com/quentin452/BattleTowersFixes/blob/1.7.10-backport/src/main/java/mod/acgaming/btfixes/mixin/vanilla/MinecraftServerMixin.java) (disabled by default)
