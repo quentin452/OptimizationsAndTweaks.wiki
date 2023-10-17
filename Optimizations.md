@@ -31,3 +31,8 @@ Disable initial world chunk load. This makes world load much faster, but in exch
 # `enableXaerosMapOptimizations`
 
 Should optimize abit fps when render the minimap from xaeros mods
+
+
+# `enableMixinEntityMoveHelper`
+
+Should reduce tps lags caused by EntityMoveHelper
