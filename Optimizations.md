@@ -36,3 +36,27 @@ Should optimize abit fps when render the minimap from xaeros mods
 # `enableMixinEntityMoveHelper`
 
 Should reduce tps lags caused by EntityMoveHelper
+
+# `enableMixinWorld`
+
+Optimize EntityWorld Tick
+
+# `enableMixinEntityAITasks`
+
+Optimize EntityAITasks Tick
+
+# `enableMixinEntitySquid`
+
+Optimize MixinEntitySquid class
+
+# `enableMixinEntityZombie`
+
+Optimize EntityZombie class
+
+# `enableMixinEntityAnimal`
+
+Optimize EntityAnimal
+
+# `enablePathFinder`
+
+*************WIP*************
