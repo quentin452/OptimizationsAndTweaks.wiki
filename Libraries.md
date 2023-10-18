@@ -16,9 +16,9 @@ Apache 3 FastMath :
 
 https://github.com/apache/commons-math
 
-FastMath : 
+FastRandom : 
 
-Idk where is the github
+https://github.com/js42721/fastrandom
 
 TroveMap :
 
