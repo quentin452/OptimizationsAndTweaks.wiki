@@ -10,3 +10,8 @@ UNDER DEV :
 - NoiseGeneratorSimplexMultithread
 
 - ChunkProviderGenerateTwo
+
+
+Apache 3 FastMath : 
+
+FastMath : 
