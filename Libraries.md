@@ -18,6 +18,6 @@ https://github.com/apache/commons-math
 
 FastMath : 
 
-airconcurrentmap :
+TroveMap :
 
-https://github.com/boilerbay/airconcurrentmap
+https://github.com/palantir/trove
