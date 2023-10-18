@@ -57,6 +57,46 @@ Optimize EntityZombie class
 
 Optimize EntityAnimal
 
-# `enablePathFinder`
+# `enableMixinPathFinder`
 
 *************WIP*************
+
+# `enableMixinEffectRenderer`
+
+Optimize EffectRenderer
+
+# `enableMixinModelRenderer`
+
+Optimize ModelRenderer
+
+# `enableMixinOpenGlHelper`
+
+Optimize OpenGlHelper
+
+# `enableMixinRenderManager`
+
+Optimize RenderManager
+
+# `enableMixinEntitySpellParticleFX`
+
+Optimize EntitySpellParticleFX
+
+# `enableMixinEntity`
+
+Optimize Entity
+
+# `enableMixinTesselator`
+
+Optimize Tesselator
+
+# `enableMixinEntityAILookIdle`
+
+Optimize EntityAILookIdle
+
+# `enableMixinEntityItem`
+
+Optimize EntityItem
+
+# `enableMixinTickHandler`
+
+Reduce tps lags caused by TickHandler from Industrial craft 2 (IC2)
