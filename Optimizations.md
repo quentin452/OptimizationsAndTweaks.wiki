@@ -100,3 +100,36 @@ Optimize EntityItem
 # `enableMixinTickHandler`
 
 Reduce tps lags caused by TickHandler from Industrial craft 2 (IC2)
+
+# `enableMixinBlockLiquid`
+
+Reduce tps lags caused by BlockLiquid
+
+# `enableMixinConfig`
+
+Reduce tps lags caused by (IC2)
+
+# `enableMixinNEIServerUtils`
+
+Reduce tps lags caused by NEIServerUtils from NEI
+
+# `enableMixinWorldServer`
+
+Reduce tps lags caused by WorldServer
+
+# `enableEntityTrackerEntry`
+
+Reduce tps lags caused by EntityTrackerEntry
+
+# `enableMixinEntityAIFollowParent`
+
+Reduce tps lags caused by EntityAIFollowParent
+
+# `enableMixinEntityChicken`
+
+Reduce tps lags caused by EntityChicken
+
+
+# `enableMixinEntityLiving`
+
+Reduce tps lags caused by EntityLiving
