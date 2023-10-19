@@ -1,3 +1,8 @@
+*************WIP*************
+*************WIP*************
+*************WIP*************
+*************WIP*************
+
 # **OPTIMIZATIONS**
 
 # `enableMixinEntityLookHelper`
@@ -57,9 +62,10 @@ Optimize EntityZombie class
 
 Optimize EntityAnimal
 
-# `enableMixinPathFinder`
+# `enableMixinPathFinding`
 
-*************WIP*************
+Optimize PathFinder,Path,PathEntity,PathNavigate,PathPoint
+
 
 # `enableMixinModelRenderer`
 
