@@ -125,3 +125,7 @@ Reduce tps lags caused by EntityChicken
 # `enableMixinEntityLiving`
 
 Reduce tps lags caused by EntityLiving
+
+# `enableMixinEntityEagle`
+
+Reduce tps lags caused by EntityEagle from Adventurer's Amulets
