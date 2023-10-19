@@ -61,10 +61,6 @@ Optimize EntityAnimal
 
 *************WIP*************
 
-# `enableMixinEffectRenderer`
-
-Optimize EffectRenderer
-
 # `enableMixinModelRenderer`
 
 Optimize ModelRenderer
