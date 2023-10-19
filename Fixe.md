@@ -51,3 +51,8 @@ Fix some cascading worldgen from Pams Harvestcraft mod
 # `enableMixinFixCascadingFromWorldGenBrassTree`
 
 Fix some cascading worldgen from Steamcraft2 mod
+
+# `enableMixinFixCascadingWorldGenFromThaumcraftWorldGenerator`
+
+Fix some cascading worldgen from Thaumcraft4 mod
+
