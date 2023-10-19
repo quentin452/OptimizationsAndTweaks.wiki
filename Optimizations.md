@@ -83,10 +83,6 @@ Optimize Entity
 
 # `enableMixinTesselator`
 
-Optimize Tesselator
-
-# `enableMixinEntityAILookIdle`
-
 Optimize EntityAILookIdle
 
 # `enableMixinEntityItem`
