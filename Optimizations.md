@@ -135,3 +135,59 @@ Reduce tps lags caused by EntityLiving
 # `enableMixinEntityEagle`
 
 Reduce tps lags caused by EntityEagle from Adventurer's Amulets
+
+# `enableMixinHackTickHandler`
+
+Reduce tps lags caused by HackTickHandler from Pneumaticraft
+
+# `enableMixinEventHandlerNEP`
+
+Reduce tps lags caused by MixinEventHandlerNEP from NotEnoughPets
+
+# `enableMixinPlayerAether`
+
+Reduce tps lags caused by PlayerAether from Aether
+
+# `enableMixinEventRegistry`
+
+Reduce tps lags caused by EventRegistry from Practical Logistics
+
+# `enableMixinAnimTickHandler`
+
+Reduce tps lags caused by AnimTickHandler from Akatsuki mod
+
+# `enableMixinAnimationHandler`
+
+Reduce tps lags caused by AnimationHandler from Akatsuki mod
+
+# `enableMixinEntitySasori`
+
+Reduce tps lags caused by EntitySasori from Akatsuki mod
+
+# `enableMixinEntitySasori2`
+
+Reduce tps lags caused by EntitySasori2 from Akatsuki mod
+
+# `enableMixinPuppetKadz`
+
+Reduce tps lags caused by PuppetKadz from Akatsuki mod
+
+# `enableMixinMapStorage`
+
+Reduce tps lags caused by MapStorage from minecraft
+
+# `enableMixinChunk`
+
+Reduce tps lags caused by Chunk from minecraft
+
+# `enableMixinBlockGrass`
+
+Reduce tps lags caused by BlockGrassfrom minecraft 
+
+# `enableMixinMinecraftServer`
+
+Tweak MinecraftServer
+
+# `enableMixinNetworkSystem`
+
+Tweak NetworkSystem
