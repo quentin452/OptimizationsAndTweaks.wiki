@@ -21,10 +21,6 @@ Apache 3 FastMath :
 
 https://github.com/apache/commons-math
 
-FastRandom : 
-
-https://github.com/js42721/fastrandom
-
 TroveMap :
 
 https://github.com/palantir/trove
