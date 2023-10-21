@@ -111,10 +111,6 @@ Reduce tps lags caused by (IC2)
 
 Reduce tps lags caused by NEIServerUtils from NEI
 
-# `enableMixinWorldServer`
-
-Reduce tps lags caused by WorldServer
-
 # `enableEntityTrackerEntry`
 
 Reduce tps lags caused by EntityTrackerEntry
@@ -187,7 +183,3 @@ Reduce tps lags caused by BlockGrassfrom minecraft
 # `enableMixinMinecraftServer`
 
 Tweak MinecraftServer
-
-# `enableMixinNetworkSystem`
-
-Tweak NetworkSystem
