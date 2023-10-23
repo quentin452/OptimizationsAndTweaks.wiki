@@ -195,3 +195,11 @@ Reduce tps lags caused by MixinEventRegistry from Practical Logistics
 # `enableMixinDataWatcher`
 
 remove uneccesary lock in DataWatcher class that making lags
+
+# `enableMixinEntityUpdate`
+
+Optimize EntityLivingBase class
+
+# `enableMixinChunkProviderServer`
+
+Optimize ChunkProviderServer class
