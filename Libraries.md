@@ -3,7 +3,7 @@
 *************WIP*************
 *************WIP*************
 
-Has listed as library is like that he doesn't make something without making new code in an addon or a mod by example 
+This list is a list that show Embedded library in the mod
 
 Multithreaded and optimized noise algorythme
 
