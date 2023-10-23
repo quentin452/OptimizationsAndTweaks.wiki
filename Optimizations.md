@@ -203,3 +203,7 @@ Optimize EntityLivingBase class
 # `enableMixinChunkProviderServer`
 
 Optimize ChunkProviderServer class
+
+# `enableMixinEntityAIAttackOnCollide`
+
+Optimize EntityAIAttackOnCollide class
