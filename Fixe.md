@@ -61,3 +61,6 @@ Fix some cascading worldgen from Steamcraft2 mod
 
 Fix some cascading worldgen from Thaumcraft4 mod
 
+# `enableMixinFixUnableToPlayUnknowSoundEventFromFarlandersmod`
+
+Fix uneable to play unknown sound event from Farlanders mod
