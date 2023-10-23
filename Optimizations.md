@@ -64,7 +64,7 @@ Optimize EntityAnimal
 
 # `enableMixinPathFinding`
 
-Optimize PathFinder,Path,PathEntity,PathNavigate,PathPoint
+Optimize PathFinder,Path,PathEntity,PathNavigate,PathPoint + fix large bottleneck in it
 
 
 # `enableMixinModelRenderer`
