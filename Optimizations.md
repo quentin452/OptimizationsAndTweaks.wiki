@@ -183,3 +183,15 @@ Reduce tps lags caused by BlockGrassfrom minecraft
 # `enableMixinMinecraftServer`
 
 Tweak MinecraftServer
+
+# `enableMixinNibbleArray`
+
+Optimize abit NibbleArray performances
+
+# `enableMixinEventRegistry`
+
+Reduce tps lags caused by MixinEventRegistry from Practical Logistics
+
+# `enableMixinDataWatcher`
+
+remove uneccesary lock in DataWatcher class that making lags
