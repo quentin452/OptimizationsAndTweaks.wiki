@@ -202,3 +202,17 @@ Optimize ChunkProviderServer class
 # `enableMixinEntityAIAttackOnCollide`
 
 Optimize EntityAIAttackOnCollide class
+
+
+# `enableMixinEntityAIPlay`
+
+Optimize EntityAIPlay class
+
+# `enableMixinEntityAIWander`
+
+Optimize EntityAIWander class
+
+# `enableMixinRandomPositionGenerator`
+
+Optimize RandomPositionGenerator class
+
