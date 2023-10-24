@@ -65,6 +65,10 @@ Fix some cascading worldgen from Thaumcraft4 mod
 
 Fix uneable to play unknown sound event from Farlanders mod
 
-# `enableMMixinEntityVillageGuard`
+# `enableMixinEntityVillageGuard`
 
 Fix a large bottleneck that destroy tps on modpacks and even without modpacks caused by pathfinding from EntityVillageGuard from Witchery mod
+
+# `enableMixinEntityAnimal`
+
+Fix a large bottleneck that destroy tps when alot of babys are in the game and follow their parents
