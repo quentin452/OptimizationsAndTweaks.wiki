@@ -119,11 +119,6 @@ Reduce tps lags caused by EntityTrackerEntry
 
 Reduce tps lags caused by EntityAIFollowParent
 
-# `enableMixinEntityChicken`
-
-Reduce tps lags caused by EntityChicken
-
-
 # `enableMixinEntityLiving`
 
 Reduce tps lags caused by EntityLiving
