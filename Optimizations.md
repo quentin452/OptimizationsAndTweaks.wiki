@@ -203,7 +203,6 @@ Optimize ChunkProviderServer class
 
 Optimize EntityAIAttackOnCollide class
 
-
 # `enableMixinEntityAIPlay`
 
 Optimize EntityAIPlay class
@@ -234,4 +233,8 @@ Optimize RandomPositionGenerator class
 
 # `enableMixinEntityAITarget`
 
-- optimize MEntityAITarget Class
+- optimize MixinEntityAITarget Class
+
+# `enableMixinCommonProxy`
+
+- optimize CommonProxy Class from catwalks2(prevented of inject if you use the original version of catwalk2) this mixin only work with the GTNH fork
