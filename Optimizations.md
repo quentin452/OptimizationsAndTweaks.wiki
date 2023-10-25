@@ -77,7 +77,7 @@ Optimize OpenGlHelper
 
 # `enableMixinRenderManager`
 
-Optimize RenderManager
+Optimize RenderManager(prevented of inject if skinport mod is loaded to prevent weird skin bug)
 
 # `enableMixinEntitySpellParticleFX`
 
