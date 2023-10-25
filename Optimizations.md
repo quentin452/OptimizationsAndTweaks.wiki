@@ -223,3 +223,7 @@ Optimize RandomPositionGenerator class
 # `enableMixinEntityAITempt`
 
 - optimize EntityAITempt + add a max follower count to reduce tps lags when alot of entities try to follow you
+
+# `enableMixinAxisAlignedBB`
+
+- optimize AxisAlignedBB Class
