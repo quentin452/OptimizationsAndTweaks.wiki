@@ -24,3 +24,8 @@ https://github.com/apache/commons-math
 TroveMap :
 
 https://github.com/palantir/trove
+
+XorShift128PlusRandom (FastRandom) : 
+
+https://github.com/kaz-Anova/StackNet/blob/master/src/utilis/XorShift128PlusRandom.java
+
