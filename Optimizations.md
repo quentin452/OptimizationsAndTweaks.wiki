@@ -227,3 +227,11 @@ Optimize RandomPositionGenerator class
 # `enableMixinAxisAlignedBB`
 
 - optimize AxisAlignedBB Class
+
+# `enableMixinEntityAINearestAttackableTarget`
+
+- optimize EntityAINearestAttackableTarget Class
+
+# `enableMixinEntityAITarget`
+
+- optimize MEntityAITarget Class
