@@ -169,7 +169,7 @@ Reduce tps lags caused by MapStorage from minecraft
 
 # `enableMixinChunk`
 
-Reduce tps lags caused by Chunk from minecraft
+Reduce tps lags caused by Chunk from minecraft(prevented of inject if Blendtronic is present) make two crashes if injected with it
 
 # `enableMixinBlockGrass`
 
