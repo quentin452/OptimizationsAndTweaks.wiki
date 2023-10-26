@@ -141,7 +141,7 @@ Reduce tps lags caused by PlayerAether from Aether
 
 # `enableMixinEventRegistry`
 
-Reduce tps lags caused by EventRegistry from Practical Logistics
+Reduce tps lags caused by EventRegistry from Practical Logistics(Only injected on clientside because on dedicated server he make crashes)
 
 # `enableMixinAnimTickHandler`
 
