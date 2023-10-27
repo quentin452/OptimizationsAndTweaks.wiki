@@ -29,3 +29,7 @@ XorShift128PlusRandom (FastRandom) :
 
 https://github.com/kaz-Anova/StackNet/blob/master/src/utilis/XorShift128PlusRandom.java
 
+
+Agrona (Methods utilities etc.. for high performances java apps) : 
+
+https://github.com/real-logic/agrona
