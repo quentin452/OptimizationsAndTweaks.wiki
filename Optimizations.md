@@ -4,6 +4,9 @@
 *************WIP*************
 
 # **OPTIMIZATIONS**
+# `enableMixinEntityArrowAttack`
+
+Optimize EntityArrowAttack + should fix a large bottleneck with witchery entities like Guard
 
 # `enableMixinEntityLookHelper`
 
