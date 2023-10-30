@@ -4,6 +4,7 @@
 *************WIP*************
 
 # **OPTIMIZATIONS**
+
 # `enableMixinEntityArrowAttack`
 
 Optimize EntityArrowAttack + should fix a large bottleneck with witchery entities like Guard
@@ -236,7 +237,12 @@ Optimize RandomPositionGenerator class
 
 # `enableMixinEntityAITarget`
 
-- optimize MixinEntityAITarget Class
+- optimize EntityAITarget Class
+
+# `enableMixinBuildCraftConfig`
+
+- optimize BuildCraftConfig Class from Buildcraft
+
 
 # `enableMixinCommonProxy`
 
