@@ -243,7 +243,14 @@ Optimize RandomPositionGenerator class
 
 - optimize BuildCraftConfig Class from Buildcraft
 
+# `enableMixinNBTTagCompound`
 
-# `enableMixinCommonProxy`
+- optimize MNBTTagCompound Class 
+
+# `enableMixinBuildCraftConfig`
+
+- (WIP)optimize EntityList Class
+
+# `enableMixinEntityList`
 
 - optimize CommonProxy Class from catwalks2(prevented of inject if you use the original version of catwalk2) this mixin only work with the GTNH fork
