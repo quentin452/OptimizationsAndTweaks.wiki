@@ -179,10 +179,6 @@ Reduce tps lags caused by Chunk from minecraft(prevented of inject if Blendtroni
 
 Reduce tps lags caused by BlockGrassfrom minecraft 
 
-# `enableMixinMinecraftServer`
-
-Tweak MinecraftServer
-
 # `enableMixinNibbleArray`
 
 Optimize abit NibbleArray performances
@@ -254,3 +250,35 @@ Optimize RandomPositionGenerator class
 # `enableMixinEntityList`
 
 - optimize CommonProxy Class from catwalks2(prevented of inject if you use the original version of catwalk2) this mixin only work with the GTNH fork
+
+# `enableMixinMinecraftServer`
+
+TODO : Optimize MinecraftServer
+
+# `enableMixinThreadedFileIOBase`
+
+TODO : Optimize ThreadedFileIOBase
+
+# `enableMixinDedicatedServer`
+
+TODO : Optimize DedicatedServer
+
+# `enableMixinFMLClientHandler`
+
+TODO : Optimize FMLClientHandler
+
+# `enableMixinFMLServerHandler`
+
+TODO : Optimize FMLServerHandler
+
+# `enableMixinMinecraft`
+
+TODO : Optimize Minecraft
+
+# `enableMixinMinecraftServerGui`
+
+TODO : Optimize MinecraftServerGui
+
+# `enableMixinSaveFormatOld`
+
+TODO : Optimize SaveFormatOld
