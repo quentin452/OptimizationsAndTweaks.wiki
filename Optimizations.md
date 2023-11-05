@@ -243,6 +243,14 @@ Optimize RandomPositionGenerator class
 
 - optimize MNBTTagCompound Class 
 
+# `enableMixinTextureManager
+
+- optimize TextureManager Class 
+
+# `enableMixinFontRenderer`
+
+- optimize FontRenderer Class 
+
 # `enableMixinBuildCraftConfig`
 
 - (WIP)optimize EntityList Class
