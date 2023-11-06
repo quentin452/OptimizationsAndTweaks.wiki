@@ -5,6 +5,10 @@
 
 # **FIXE**
 
+# `enableMixinSettings`
+
+Fix crash caused by Portal Gun mod caused by Recipes
+
 # `enableMixinGodZillaFix`
 
 Fix Mobzilla log spam from orespawn by disabling the warning(disabled by default)
