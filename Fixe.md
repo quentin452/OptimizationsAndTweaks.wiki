@@ -76,3 +76,7 @@ Fix a large bottleneck that destroy tps when alot of babys are in the game and f
 # `enableMixinItemBlockling`
 
 Fix null crash from BlockLing
+
+# `enableMixinWorldOverlayRenderer`
+
+Fix null between F7 Key from NEi and Small Stairs block
