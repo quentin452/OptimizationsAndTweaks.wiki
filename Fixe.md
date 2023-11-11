@@ -80,3 +80,7 @@ Fix null crash from BlockLing
 # `enableMixinWorldOverlayRenderer`
 
 Fix null crash between F7 Key from NEi and Small Stairs block
+
+# `enableMixinFamiliar`
+
+todo : Fix https://github.com/quentin452/privates-minecraft-modpack/issues/48
