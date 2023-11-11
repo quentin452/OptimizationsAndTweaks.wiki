@@ -79,4 +79,4 @@ Fix null crash from BlockLing
 
 # `enableMixinWorldOverlayRenderer`
 
-Fix null between F7 Key from NEi and Small Stairs block
+Fix null crash between F7 Key from NEi and Small Stairs block
