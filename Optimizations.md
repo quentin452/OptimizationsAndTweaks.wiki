@@ -294,3 +294,7 @@ TODO : Optimize SaveFormatOld
 # `enableMixinWorldServer`
 
 TODO : Optimize WorldServer
+
+# `enableMixinUtils `
+
+Optimize Utils Class from Et Futurum Requiem
