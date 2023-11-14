@@ -28,3 +28,7 @@ Add config to disable gui from Essence of the God mod
 # `enableMixinAetherTileEntities`
 
 Add a config to change name of Aether tiles to fix a conflict with Essence of the God
+
+# `enableMixinEntityEventHandler`
+
+Add a config to disable book on player spawning in the world
