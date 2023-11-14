@@ -84,3 +84,15 @@ Fix null crash between F7 Key from NEi and Small Stairs block
 # `enableMixinFamiliar`
 
 todo : Fix https://github.com/quentin452/privates-minecraft-modpack/issues/48
+
+# `enableMixinEventHandler `
+
+Fix null crash caused by onLivingUpdate from Hardcore Wither mod
+
+# `enableMixinEVENT_BUS_EventHandler`
+
+Fix stackoverflow between Custom Mob Spawner and ShinColle
+
+# `enableMixinBetterBurning `
+
+Fix null crash caused by onLivingTick
