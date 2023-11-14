@@ -20,3 +20,11 @@ Add oredicts for Gems n jewels mod
 # `enableMixinRegisterOreDict`
 
 Add oredicts for Industrial Upgrade
+
+# `enableMixindisablingguifromEssenceofthegod`
+
+Add config to disable gui from Essence of the God mod
+
+# `enableMixinAetherTileEntities`
+
+Add a config to change name of Aether tiles to fix a conflict with Essence of the God
