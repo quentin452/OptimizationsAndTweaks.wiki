@@ -32,3 +32,8 @@ Add a config to change name of Aether tiles to fix a conflict with Essence of th
 # `enableMixinEntityEventHandler`
 
 Add a config to disable book on player spawning in the world
+
+
+# `enableMixinAddConfigForLOTRBIOMEIDS`
+
+Add Config for Biome ids LOTR
