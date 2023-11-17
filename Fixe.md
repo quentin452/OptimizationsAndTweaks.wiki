@@ -97,7 +97,10 @@ Fix stackoverflow between Custom Mob Spawner and ShinColle
 
 Fix null crash caused by onLivingTick
 
-
 # `enableMixinAppleFuelHandler`
 
 Fix null crashes caused by AppleFuelHandler Class from Growthcraft
+
+# `MixinLOTRWorldProvider`
+
+Fix crash between lotr and endlessids
