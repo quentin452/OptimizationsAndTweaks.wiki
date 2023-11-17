@@ -40,3 +40,7 @@ Add Config for Biome ids LOTR
 # `enableMixinMain`
 
 Disable attackindicator from Lotr Improvements if my fork of lotr is installed
+
+# `enableMixinEFConfiguration`
+
+Fix eternalfrost biomes ids are hardcoded at 255(by removing it) if endlessids ids is installed
