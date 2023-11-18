@@ -104,3 +104,11 @@ Fix null crashes caused by AppleFuelHandler Class from Growthcraft
 # `MixinLOTRWorldProvider`
 
 Fix crash between lotr and endlessids
+
+# `enableMixinBlockTickingWater `
+
+Fix stackoverflow from cofhcore
+
+# `enableMixinScanManager `
+
+Fix null crash from thaumcraft from ScanManager class
