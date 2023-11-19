@@ -307,9 +307,9 @@ Optimize BlockFalling
 
 Optimize LootPPHelper from Loot++ Mod
 
-# `enableMixinForgeBase`
+# `enableOptimizeMatmos`
 
-Optimize ForgeBase class from Matmos
+Optimize Matmos
 
 # `enableMixinClassDiscoverer`
 
