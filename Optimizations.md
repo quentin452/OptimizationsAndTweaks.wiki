@@ -291,6 +291,10 @@ TODO : Optimize SaveFormatOld
 
 TODO : Optimize WorldServer
 
-# `enableMixinUtils `
+# `enableMixinUtils`
 
 Optimize Utils Class from Et Futurum Requiem
+
+# `enableMixinUnthaumic`
+
+Optimize Unthaumic class from ThaumcraftMinusThaumcraft
