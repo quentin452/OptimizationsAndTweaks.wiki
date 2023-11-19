@@ -298,3 +298,31 @@ Optimize Utils Class from Et Futurum Requiem
 # `enableMixinUnthaumic`
 
 Optimize Unthaumic class from ThaumcraftMinusThaumcraft
+
+# `enableMixinBlockFalling`
+
+Optimize BlockFalling
+
+# `enableMixinLootPPHelper`
+
+Optimize LootPPHelper from Loot++ Mod
+
+# `enableMixinForgeBase`
+
+Optimize ForgeBase class from Matmos
+
+# `enableMixinClassDiscoverer`
+
+Optimize ClassDiscoverer from CodeChickenCore
+
+# `enableMixinMappingThread`
+
+Optimize MappingThread class from Thaumcraft
+
+# `enableMixinCodecIBXM`
+
+Optimize CodecIBXM Class.
+
+# `enableMixinEntityRenderer`
+
+Optimize EntityRenderer Class.
