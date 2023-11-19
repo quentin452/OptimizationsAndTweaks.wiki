@@ -49,10 +49,6 @@ Fix eternalfrost biomes ids are hardcoded at 255(by removing it) if endlessids i
 
 Remove unecessary println in KitchenCraftMachines class from KitchenCraft Mod
 
-# `enableMixinItemMobSpawner`
-
-Remove Mob Spawner loading from NEI to reduce cpu time
-
 # `enableMixinVersionInfo`
 
 Remove Version check from Mal Core mod
