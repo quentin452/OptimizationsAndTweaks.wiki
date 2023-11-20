@@ -66,11 +66,6 @@ Optimize EntityAnimal
 
 Optimize PathFinder,Path,PathEntity,PathNavigate,PathPoint + fix large bottleneck in it
 
-
-# `enableMixinModelRenderer`
-
-Optimize ModelRenderer
-
 # `enableMixinOpenGlHelper`
 
 Optimize OpenGlHelper
