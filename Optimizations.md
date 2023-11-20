@@ -320,4 +320,4 @@ Optimize CodecIBXM Class.
 
 # `enableMixinEntityRenderer`
 
-Optimize EntityRenderer Class.(avoided from injected if fastcraft is present)
+Optimize EntityRenderer Class.(avoided from injected if fastcraft or optifine is present)
