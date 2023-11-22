@@ -62,10 +62,6 @@ Optimize EntityZombie class
 
 Optimize EntityAnimal
 
-# `enableMixinPathFinding`
-
-Optimize PathFinder,Path,PathEntity,PathNavigate,PathPoint + fix large bottleneck in it
-
 # `enableMixinOpenGlHelper`
 
 Optimize OpenGlHelper
@@ -321,3 +317,23 @@ Optimize CodecIBXM Class.
 # `enableMixinEntityRenderer`
 
 Optimize EntityRenderer Class.(avoided from injected if fastcraft or optifine is present)
+
+# `enableMixinModelRenderer`
+
+Optimize ModelRenderer Class.(avoided from injected if fastcraft is present)
+
+# `enableMixinRenderList`
+
+Optimize RenderList Class.
+
+# `enableMixinRenderGlobal`
+
+Optimize RenderGlobal Class.
+
+# `enableMixinTextureUtil`
+
+Optimize TextureUtil Class.
+
+# `enableMixinItemRenderer`
+
+Optimize ItemRenderer Class.
