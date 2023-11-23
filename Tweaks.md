@@ -35,7 +35,7 @@ Add a config to disable book on player spawning in the world
 
 # `enableMixinAddConfigForLOTRBIOMEIDS`
 
-Add Config for Biome ids LOTR
+Add Config for Biome ids LOTR(prevented from inject if My fork of lotr is used)
 
 # `enableMixinMain`
 
