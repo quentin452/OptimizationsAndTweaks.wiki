@@ -103,7 +103,7 @@ Fix null crashes caused by AppleFuelHandler Class from Growthcraft
 
 # `MixinLOTRWorldProvider`
 
-Fix crash between lotr and endlessids
+Fix crash between lotr and endlessids (prevented from inject if My fork of lotr is used)
 
 # `enableMixinBlockTickingWater `
 
