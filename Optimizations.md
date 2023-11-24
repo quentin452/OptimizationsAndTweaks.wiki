@@ -337,3 +337,19 @@ Optimize TextureUtil Class.
 # `enableMixinItemRenderer`
 
 Optimize ItemRenderer Class.
+
+# `enableMixinVec3`
+
+Optimize Vec3 Class.
+
+# `enableMixinRenderItem`
+
+Optimize RenderItem Class.
+
+# `enableMixinGuiNewChat`
+
+Optimize GuiNewChat Class.
+
+# `enableMixinGui`
+
+Optimize Gui Class.
