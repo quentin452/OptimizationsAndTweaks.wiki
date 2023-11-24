@@ -268,7 +268,7 @@ TODO : Optimize FMLServerHandler
 
 # `enableMixinMinecraft`
 
-TODO : Optimize Minecraft
+Optimize Minecraft(avoided from inject if falsetweaks is enabled, causing crashes with occlusion renderer)
 
 # `enableMixinMinecraftServerGui`
 
@@ -328,7 +328,7 @@ Optimize RenderList Class.
 
 # `enableMixinRenderGlobal`
 
-Optimize RenderGlobal Class.
+Optimize RenderGlobal Class.(avoided from injected if fastcraft or optifine is present)
 
 # `enableMixinTextureUtil`
 
