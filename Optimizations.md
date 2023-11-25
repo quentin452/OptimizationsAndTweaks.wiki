@@ -353,3 +353,8 @@ Optimize GuiNewChat Class.
 # `enableMixinGui`
 
 Optimize Gui Class.
+
+# `enableMixinEntityDarkMiresi`
+
+Optimize EntityDarkMiresi Class.
+
