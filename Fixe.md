@@ -105,10 +105,14 @@ Fix null crashes caused by AppleFuelHandler Class from Growthcraft
 
 Fix crash between lotr and endlessids (prevented from inject if My fork of lotr is used)
 
-# `enableMixinBlockTickingWater `
+# `enableMixinBlockTickingWater`
 
 Fix stackoverflow from cofhcore
 
-# `enableMixinScanManager `
+# `enableMixinScanManager`
 
 Fix null crash from thaumcraft from ScanManager class
+
+# `enableMixinGuiWorldSelection`
+
+Fix a conflict between my MixinFontRenderer and Advanced World Selection mod
