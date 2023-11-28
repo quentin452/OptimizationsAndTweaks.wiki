@@ -154,10 +154,6 @@ Reduce tps lags caused by EntitySasori2 from Akatsuki mod
 
 Reduce tps lags caused by PuppetKadz from Akatsuki mod
 
-# `enableMixinMapStorage`
-
-Reduce tps lags caused by MapStorage from minecraft
-
 # `enableMixinChunk`
 
 Reduce tps lags caused by Chunk from minecraft(prevented of inject if Blendtronic is present) make two crashes if injected with it
