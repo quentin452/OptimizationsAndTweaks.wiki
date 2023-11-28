@@ -52,7 +52,3 @@ Remove unecessary println in KitchenCraftMachines class from KitchenCraft Mod
 # `enableMixinVersionInfo`
 
 Remove Version check from Mal Core mod
-
-# `enableMixinProfiler`
-
-Disable Profilers methods
