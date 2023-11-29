@@ -316,7 +316,7 @@ Optimize EntityRenderer Class.(avoided from injected if fastcraft or optifine is
 
 # `enableMixinModelRenderer`
 
-Optimize ModelRenderer Class.(avoided from injected if fastcraft is present)
+Optimize ModelRenderer Class.(avoided from injected if optifine is present)
 
 # `enableMixinRenderList`
 
