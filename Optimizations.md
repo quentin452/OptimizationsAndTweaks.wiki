@@ -356,5 +356,9 @@ Optimize EntityDarkMiresi Class.
 
 # `enableMixinPathFinder`
 
-Optimize MixinPathFinder Class.(Should reduce getBlock overhead caused by func_82565_a)
+Optimize PathFinder Class.(Should reduce getBlock overhead caused by func_82565_a)
+
+# `enableMixinAnvilChunkLoader`
+
+Optimize AnvilChunkLoader Class.
 
