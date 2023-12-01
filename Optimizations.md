@@ -362,3 +362,6 @@ Optimize PathFinder Class.(Should reduce getBlock overhead caused by func_82565_
 
 Optimize AnvilChunkLoader Class.
 
+# `enableMixinWorldGenMinable`
+
+Optimize WorldGenMinable Class.
