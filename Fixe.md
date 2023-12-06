@@ -113,10 +113,6 @@ Fix stackoverflow from cofhcore
 
 Fix null crash from thaumcraft from ScanManager class
 
-# `enableMixinGuiWorldSelection`
-
-Fix a conflict between my MixinFontRenderer and Advanced World Selection mod
-
 # `enableMixinRagdollCorpse`
 
 Fix a null crash when exiting world from Ragdoll Corpse mod
