@@ -232,7 +232,7 @@ Optimize RandomPositionGenerator class
 
 # `enableMixinFontRenderer`
 
-- optimize FontRenderer Class 
+- optimize FontRenderer Class (Prevented from inject if Optifine or SmoothFont is present)
 
 # `enableMixinBuildCraftConfig`
 
