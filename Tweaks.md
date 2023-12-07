@@ -52,3 +52,7 @@ Remove unecessary println in KitchenCraftMachines class from KitchenCraft Mod
 # `enableMixinVersionInfo`
 
 Remove Version check from Mal Core mod
+
+# `enableMixinWorld`
+
+Add better logging to "Exception getting block type in world" + remove RuntimeException to prevent crash
