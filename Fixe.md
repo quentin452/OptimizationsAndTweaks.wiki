@@ -116,3 +116,7 @@ Fix null crash from thaumcraft from ScanManager class
 # `enableMixinRagdollCorpse`
 
 Fix a null crash when exiting world from Ragdoll Corpse mod
+
+# `enableMixinopisProfilerEvent`
+
+Fix a null crash when terminating profiler from Opis mod when using bad mods?????
