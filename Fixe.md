@@ -25,6 +25,14 @@ Fix spam logs with minefactory reloaded when he is installed with several mods l
 
 Fix some cascading worldgen caused by rubber trees from minefactory reloaded mod
 
+# `enableMixinWorldGenCandelilla`
+
+Fix some cascading worldgen caused by GardenStuff mod
+
+# `enableMixinFixRubberTreesMinefactoryReloadedCascadingWorldgenFix`
+
+Fix some cascading worldgen caused by rubber trees from minefactory reloaded mod
+
 # `enableMixinFixWorldGenLakesMetaMinefactoryReloadedCascadingWorldgenFix`
 
 Fix some cascading worldgen caused by lakes from minefactory reloaded mod
