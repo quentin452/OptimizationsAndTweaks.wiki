@@ -365,3 +365,7 @@ Optimize AnvilChunkLoader Class.
 # `enableMixinWorldGenMinable`
 
 Optimize WorldGenMinable Class.
+
+# `enableMixinMedUtils`
+
+Optimize MedUtils Class from DiseaseCraft.
