@@ -71,7 +71,27 @@ Fix some cascading worldgen from Steamcraft2 mod
 
 # `enableMixinFixCascadingWorldGenFromThaumcraftWorldGenerator`
 
-Fix some cascading worldgen from Thaumcraft4 mod
+Fix some cascading worldgen from ThaumcraftWorldGenerator from Thaumcraft4 mod
+
+# `enableMixinWorldGenGreatwoodTrees`
+
+Fix some cascading worldgen from WorldGenGreatwoodTrees from Thaumcraft4 mod
+
+# `enableMixinWorldGenEldritchRing`
+
+Fix some cascading worldgen from WorldGenEldritchRing from Thaumcraft4 mod
+
+# `enableMixinWorldGenCustomFlowers`
+
+Fix some cascading worldgen from WorldGenCustomFlowers from Thaumcraft4 mod
+
+# `enableMixinWorldGenSilverwoodTrees`
+
+Fix some cascading worldgen from WorldGenSilverwoodTrees from Thaumcraft4 mod
+
+# `enableMixinThaumcraftUtils`
+
+Fix some cascading worldgen from Utils class from Thaumcraft4 mod
 
 # `enableMixinFixUnableToPlayUnknowSoundEventFromFarlandersmod`
 
