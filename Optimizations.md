@@ -365,3 +365,47 @@ Optimize WorldGenMinable Class.
 # `enableMixinMedUtils`
 
 Optimize MedUtils Class from DiseaseCraft.
+
+# `enableMixinShipKeyHandler`
+
+Optimize ShipKeyHandler Class from Davinci Vessels.
+
+# `enableMixinEntity`
+
+Optimize Entity Class.
+
+# `enableMixinBlock`
+
+Optimize Block Class.
+
+# `enableMixinHooksCore`
+
+Optimize HooksCore Class from CofhCore.
+
+# `enableMixinBlockDynamicLiquid`
+
+Optimize BlockDynamicLiquid Class.
+
+# `enableMixinDimensionManager`
+
+Optimize DimensionManager Class.
+
+# `enableMixinEntityTrackerEntry`
+
+Optimize EntityTrackerEntry Class.
+
+# `enableMixinEntityTracker`
+
+Optimize EntityTracker Class.
+
+# `enableMixinIntCache`
+
+Optimize IntCache Class.
+
+# `enableMixinModifiableAttributeInstance`
+
+Optimize ModifiableAttributeInstance Class.
+
+# `enableMixinNetworkManager`
+
+Optimize NetworkManager Class.
