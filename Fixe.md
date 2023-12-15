@@ -85,10 +85,6 @@ Fix some cascading worldgen from WorldGenEldritchRing from Thaumcraft4 mod
 
 Fix some cascading worldgen from WorldGenCustomFlowers from Thaumcraft4 mod
 
-# `enableMixinWorldGenSilverwoodTrees`
-
-Fix some cascading worldgen from WorldGenSilverwoodTrees from Thaumcraft4 mod
-
 # `enableMixinThaumcraftUtils`
 
 Fix some cascading worldgen from Utils class from Thaumcraft4 mod
