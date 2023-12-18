@@ -409,3 +409,23 @@ Optimize ModifiableAttributeInstance Class.
 # `enableMixinNetworkManager`
 
 Optimize NetworkManager Class.
+
+# `enableMixinStringTranslate`
+
+Optimize StringTranslate Class.
+
+# `enableMixinBlockLeaves`
+
+Optimize BlockLeaves Class.
+
+# `enableMixinRenderBlocks`
+
+Optimize RenderBlocks  Class.
+
+# `enableMixinBiomeCache`
+
+Optimize BiomeCache Class.
+
+# `enableMixinPlayerSpecials`
+
+Optimize PlayerSpecials Class from Instrumentus.
