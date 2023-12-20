@@ -429,3 +429,11 @@ Optimize BiomeCache Class.
 # `enableMixinPlayerSpecials`
 
 Optimize PlayerSpecials Class from Instrumentus.
+
+# `enableMixinNetherliciousEventHandler`
+
+Optimize NetherliciousEventHandler Class from Netherlicious.
+
+# `enableMixinEventHandlerEntity`
+
+Optimize EventHandlerEntity Class from Thaumcraft.
