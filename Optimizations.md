@@ -437,3 +437,15 @@ Optimize NetherliciousEventHandler Class from Netherlicious.
 # `enableMixinEventHandlerEntity`
 
 Optimize EventHandlerEntity Class from Thaumcraft.
+
+# `enableMixinKoRINEventHandler`
+
+Optimize KoRINEventHandler Class from Korin Blue Bedrock mod.
+
+# `enableMixinPlayerAetherEvents`
+
+Optimize PlayerAetherEvents Class from Aether mod.
+
+# `enableMixinWardenicChargeEvents`
+
+Optimize WardenicChargeEvents Class from Thaumic Revelation.
