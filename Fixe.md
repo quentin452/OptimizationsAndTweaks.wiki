@@ -144,3 +144,7 @@ Fix a null crash when exiting world from Ragdoll Corpse mod
 # `enableMixinopisProfilerEvent`
 
 Fix a null crash when terminating profiler from Opis mod when using bad mods?????
+
+# `enableMixinGenericEventsWitchery`
+
+Fix a null crash when openning manual from some mods if witchery and ars magica are present by disabling a behavior in witchery?????
