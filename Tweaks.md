@@ -56,3 +56,7 @@ Remove Version check from Mal Core mod
 # `enableMixinWorld`
 
 Add better logging to "Exception getting block type in world" + remove RuntimeException to prevent crash
+
+# `enableMinenauticaBiomeIDConfig`
+
+Add a config to change BiomeID from Minenautica
