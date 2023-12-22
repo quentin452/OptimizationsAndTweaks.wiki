@@ -195,4 +195,4 @@ Fix cascading worldgen caused by BiomeBlobGen Class from Netherlicious
 
 # `enableMixinCrystalFormationBig`
 
-Fix cascading worldgen caused by CrystalFormationBig  Class from Netherlicious
+Fix cascading worldgen caused by CrystalFormationBig Class from Netherlicious
