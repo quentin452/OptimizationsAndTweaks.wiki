@@ -172,3 +172,27 @@ Reduce cascading worldgen caused CanBlockStay Class from Minenautica (disabled b
 # `enableMixinBiomeGenKelpForest`
 
 Reduce cascading worldgen caused BiomeGenKelpForest Class from Minenautica (disabled by default cause issues)
+
+# `enableMixinVentGeneratorSingle`
+
+Fix cascading worldgen caused by VentGeneratorSingle Class from Netherlicious
+
+# `enableMixinWorldGeneratorAdv`
+
+Fix cascading worldgen caused by WorldGeneratorAdv Class from Netherlicious
+
+# `enableMixinCrystalFormationHangingBig`
+
+Fix cascading worldgen caused by CrystalFormationHangingBig Class from Netherlicious
+
+# `enableMixinRuptureSpike`
+
+Fix cascading worldgen caused by RuptureSpike Class from Netherlicious
+
+# `enableMixinBiomeBlobGen`
+
+Fix cascading worldgen caused by BiomeBlobGen Class from Netherlicious
+
+# `enableMixinCrystalFormationBig`
+
+Fix cascading worldgen caused by CrystalFormationBig  Class from Netherlicious
