@@ -152,3 +152,23 @@ Fix a null crash when openning manual from some mods if witchery and ars magica 
 # `enableMixinCommonProxyRunicDungeons`
 
 Fix crash caused by already registered Entity id if Minenautica + Runic dungeons is installed in some modpacks (require ConfigHelper to inject the mixin)
+
+# `enableMixinGenerateCoral`
+
+Reduce cascading worldgen caused GenerateCoral Class from Minenautica (disabled by default cause issues)
+
+# `enableMixinAluminumOxideWorldGen`
+
+Reduce cascading worldgen caused AluminumOxideWorldGen Class from Minenautica (disabled by default cause issues)
+
+# `enableMixinBloodgrass`
+
+Reduce cascading worldgen caused Bloodgrass Class from Minenautica (disabled by default cause issues)
+
+# `enableMixinCanBlockStay`
+
+Reduce cascading worldgen caused CanBlockStay Class from Minenautica (disabled by default cause issues)
+
+# `enableMixinBiomeGenKelpForest`
+
+Reduce cascading worldgen caused BiomeGenKelpForest Class from Minenautica (disabled by default cause issues)
