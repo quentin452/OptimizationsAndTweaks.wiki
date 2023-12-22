@@ -148,3 +148,7 @@ Fix a null crash when terminating profiler from Opis mod when using bad mods????
 # `enableMixinGenericEventsWitchery`
 
 Fix a null crash when openning manual from some mods if witchery and ars magica are present by disabling a behavior in witchery?????
+
+# `enableMixinCommonProxyRunicDungeons`
+
+Fix crash caused by already registered Entity id if Minenautica + Runic dungeons is installed in some modpacks (require ConfigHelper to inject the mixin)
