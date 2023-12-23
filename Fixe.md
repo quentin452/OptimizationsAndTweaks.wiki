@@ -57,6 +57,10 @@ Fix some cascading worldgen caused by PamTrees from Pam's Harvestcraft Mod
 
 Fix some cascading worldgen caused by WorldGenSlimeCarnage from Slime Carnage Mod
 
+# `enableWorldGenMadLab`
+
+Fix some cascading worldgen caused by WorldGenMadLab from Slime Carnage Mod
+
 # `enableMixinOreDictCofhFix`
 
 Fix a crash sometimes on world loading caused by OreDictionaryArbiter from Cofh core Mod 
