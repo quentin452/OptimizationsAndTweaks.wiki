@@ -457,3 +457,11 @@ Optimize LaunchClassLoader Class(but it seem that the mixin do nothing ingame)(n
 # `enableMixinLanguageRegistry`
 
 Optimize LanguageRegistry Class.
+
+# `enableMixinInfoTypeRegistry`
+
+Optimize InfoTypeRegistry Class from Practical Logistics.
+
+# `enableMixinTierRecipeManager`
+
+Optimize TierRecipeManager Class from TrainCraft/Traincraft RWC Edition.
