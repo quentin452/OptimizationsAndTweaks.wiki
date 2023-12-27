@@ -452,4 +452,8 @@ Optimize WardenicChargeEvents Class from Thaumic Revelation.
 
 # `enableMixinLaunchClassLoader`
 
-Optimize LaunchClassLoader Class(but it seem that the mixin do nothing ingame).
+Optimize LaunchClassLoader Class(but it seem that the mixin do nothing ingame)(need testings).
+
+# `enableMixinLanguageRegistry`
+
+Optimize LanguageRegistry Class.
