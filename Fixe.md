@@ -200,3 +200,15 @@ Fix cascading worldgen caused by BiomeBlobGen Class from Netherlicious
 # `enableMixinCrystalFormationBig`
 
 Fix cascading worldgen caused by CrystalFormationBig Class from Netherlicious
+
+# `enableMixinColoredIron`
+
+Fix a crash caused by ColoredIron Class from Colored iron mod
+
+# `enableMixinEntityRegistererOreSpiders`
+
+Fix a crash caused by EntityRegistererOreSpiders Class from Ore Spiders mod
+
+# `enableMixinContainer`
+
+Fix a crash?????? caused by Container Class from Vanilla due to ArrayList
