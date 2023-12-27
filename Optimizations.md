@@ -449,3 +449,7 @@ Optimize PlayerAetherEvents Class from Aether mod.
 # `enableMixinWardenicChargeEvents`
 
 Optimize WardenicChargeEvents Class from Thaumic Revelation.
+
+# `enableMixinLaunchClassLoader`
+
+Optimize LaunchClassLoader Class(but it seem that the mixin do nothing ingame).
