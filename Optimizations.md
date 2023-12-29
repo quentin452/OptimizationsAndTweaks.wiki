@@ -386,10 +386,6 @@ Optimize HooksCore Class from CofhCore.
 
 Optimize BlockDynamicLiquid Class.
 
-# `enableMixinDimensionManager`
-
-Optimize DimensionManager Class.
-
 # `enableMixinEntityTrackerEntry`
 
 Optimize EntityTrackerEntry Class.
