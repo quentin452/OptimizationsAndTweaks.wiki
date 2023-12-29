@@ -208,7 +208,3 @@ Fix a crash caused by ColoredIron Class from Colored iron mod
 # `enableMixinEntityRegistererOreSpiders`
 
 Fix a crash caused by EntityRegistererOreSpiders Class from Ore Spiders mod
-
-# `enableMixinContainer`
-
-Fix a crash?????? caused by Container Class from Vanilla due to ArrayList
