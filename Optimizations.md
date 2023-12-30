@@ -469,3 +469,11 @@ Optimize Loader Class from Vanilla (Disabled due to crash on startup).
 # `enableMixinThaumcraftCraftingManager`
 
 Optimize ThaumcraftCraftingManager from Thaumcraft To Reduce loading time
+
+# `enableMixinThaumcraftHelperEU`
+
+Optimize ThaumcraftHelper class From Extra Utilities
+
+# `enableMixinBlockBreakingRegistry`
+
+Optimize BlockBreakingRegistry class From Extra Utilities
