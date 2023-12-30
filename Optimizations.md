@@ -461,3 +461,11 @@ Optimize InfoTypeRegistry Class from Practical Logistics.
 # `enableMixinTierRecipeManager`
 
 Optimize TierRecipeManager Class from TrainCraft/Traincraft RWC Edition.
+
+# `enableMixinLoader`
+
+Optimize Loader Class from Vanilla (Disabled due to crash on startup).
+
+# `enableMixinThaumcraftCraftingManager`
+
+Optimize ThaumcraftCraftingManager from Thaumcraft To Reduce loading time
