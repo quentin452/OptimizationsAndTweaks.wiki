@@ -163,7 +163,15 @@ Reduce cascading worldgen caused GenerateCoral Class from Minenautica (disabled 
 
 # `enableMixinAluminumOxideWorldGen`
 
-Reduce cascading worldgen caused AluminumOxideWorldGen Class from Minenautica (disabled by default cause issues)
+Fix an infinite loop during worldgen caused by AluminumOxideWorldGen Class from Minenautica (disabled by default cause issues)
+
+# `enableMixinShipWreckGenerator`
+
+Fix an infinite loop during worldgen caused by ShipWreckGenerator Class from Fossil and archeology Revival
+
+# `enableMixinAcademyGenerator`
+
+Fix an infinite loop during worldgen caused by AcademyGenerator Class from Fossil and archeology Revival
 
 # `enableMixinBloodgrass`
 
