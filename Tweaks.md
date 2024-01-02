@@ -75,4 +75,8 @@ Add a config to change BiomeID from Lots O Mobs mod
 
 # `enableMixinBiomeRegistryLotsOMobs`
 
+Add a config to change BiomeID from DisasterCraft mod
+
+# `enableMixinAddConfigForDisastercraft`
+
 Disable recipes viewer from NeiHandlerPackagedAuto class to reduce ram usage (Packaged Auto mod)
