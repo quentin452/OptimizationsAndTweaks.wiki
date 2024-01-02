@@ -29,7 +29,11 @@ Add config to disable gui from Essence of the God mod
 
 Add a config to change name of Aether tiles to fix a conflict with Essence of the God
 
-# `enableMixinEntityEventHandler`
+# `enableMixinAetherTileEntities`
+
+Add a config to change name of Fanstatic Fish Mod tiles to fix a conflict with an another mod
+
+# `enableMixinFantasticMod`
 
 Add a config to disable book on player spawning in the world
 
@@ -60,6 +64,10 @@ Add better logging to "Exception getting block type in world" + remove RuntimeEx
 # `enableMinenauticaBiomeIDConfig`
 
 Add a config to change BiomeID from Minenautica
+
+# `enableMixinModBaseMinegicka`
+
+Add a config to change PotionID from Minegicka
 
 # `enableMinenauticaBiomeIDConfig`
 
