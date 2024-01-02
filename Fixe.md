@@ -25,6 +25,19 @@ Fix spam logs with minefactory reloaded when he is installed with several mods l
 
 Fix some cascading worldgen caused by rubber trees from minefactory reloaded mod
 
+# `enableMixinWorldGenPyramid`
+
+Fix some cascading worldgen caused by WorldGenPyramid Class from Atum mod
+
+
+# `enableMixinWorldGenOasis`
+
+Fix some cascading worldgen caused by WorldGenOasis Class from Atum mod
+
+# `enableMixinWorldGenRuins`
+
+Fix some cascading worldgen caused by WorldGenRuins Class from Atum mod
+
 # `enableMixinWorldGenCandelilla`
 
 Fix some cascading worldgen caused by GardenStuff mod
