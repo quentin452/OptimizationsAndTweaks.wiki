@@ -161,6 +161,10 @@ Fix crash caused by already registered Entity id if Minenautica + Runic dungeons
 
 Fix crash caused by already registered Entity id if ELIJAHSCHOCOLATEMOD + (Unknown mod) are installed in some modpacks (require ConfigHelper to inject the mixin)
 
+# `enableMixinEldritchEmpireRegistration`
+
+Fix crash caused by already registered Entity id if Eldritch Empire + (Unknown mod) are installed in some modpacks (require ConfigHelper to inject the mixin)
+
 # `enableMixinGenerateCoral`
 
 Reduce cascading worldgen caused GenerateCoral Class from Minenautica (disabled by default cause issues)
