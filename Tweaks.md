@@ -61,6 +61,10 @@ Add better logging to "Exception getting block type in world" + remove RuntimeEx
 
 Add a config to change BiomeID from Minenautica
 
-# `enableMixinNeiHandlerPackagedAuto`
+# `enableMinenauticaBiomeIDConfig`
+
+Add a config to change BiomeID from Lots O Mobs mod
+
+# `enableMixinBiomeRegistryLotsOMobs`
 
 Disable recipes viewer from NeiHandlerPackagedAuto class to reduce ram usage (Packaged Auto mod)
