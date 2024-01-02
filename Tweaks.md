@@ -63,7 +63,7 @@ Add better logging to "Exception getting block type in world" + remove RuntimeEx
 
 # `enableMinenauticaBiomeIDConfig`
 
-Add a config to change BiomeID from Minenautica
+Add a config to change BiomeID from Minenautica mod
 
 # `enableMixinModBaseMinegicka`
 
