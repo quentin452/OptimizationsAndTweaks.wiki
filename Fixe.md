@@ -29,7 +29,6 @@ Fix some cascading worldgen caused by rubber trees from minefactory reloaded mod
 
 Fix some cascading worldgen caused by WorldGenPyramid Class from Atum mod
 
-
 # `enableMixinWorldGenOasis`
 
 Fix some cascading worldgen caused by WorldGenOasis Class from Atum mod
@@ -37,6 +36,14 @@ Fix some cascading worldgen caused by WorldGenOasis Class from Atum mod
 # `enableMixinWorldGenRuins`
 
 Fix some cascading worldgen caused by WorldGenRuins Class from Atum mod
+
+# `enableMixinStringPopulate`
+
+Fix some cascading worldgen caused by StringPopulate Class from Buildcraft mod
+
+# `enableMixinHiveDecorator`
+
+Fix some cascading worldgen caused by HiveDecorator Class from Forestry mod
 
 # `enableMixinWorldGenCandelilla`
 
@@ -194,9 +201,21 @@ Fix an infinite loop during worldgen caused by AluminumOxideWorldGen Class from 
 
 Fix an infinite loop during worldgen caused by ShipWreckGenerator Class from Fossil and archeology Revival
 
+# `enableMixinWorldGenMiscStructures`
+
+Fix cascading worldgens caused by WorldGenMiscStructures Class from Fossil and archeology Revival
+
 # `enableMixinAcademyGenerator`
 
 Fix an infinite loop during worldgen caused by AcademyGenerator Class from Fossil and archeology Revival
+
+# `enableMixinGOBLINWorldGenGVillage1`
+
+Fix cascading worldgens caused by GOBLINWorldGenGVillage1 Class from Goblin mod
+
+# `enableMixinMAMWorldGenerator`
+
+Fix cascading worldgens caused by MAMWorldGenerator Class from Mythic And Monster mod (By rewriting the worldgen code by using Recurrent Complex) need recurrent complex (the mixin will not be applied if Recurrent complex and Mythic and monster are not present
 
 # `enableMixinBloodgrass`
 
