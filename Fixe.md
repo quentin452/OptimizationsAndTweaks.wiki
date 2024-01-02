@@ -75,6 +75,10 @@ Fix some cascading worldgen from Steamcraft2 mod
 
 # `enableMixinFixCascadingWorldGenFromThaumcraftWorldGenerator`
 
+Fix some cascading worldgen from WorldGenSilverwoodTrees from Thaumcraft4 mod
+
+# `enableMixinWorldGenSilverwoodTrees`
+
 Fix some cascading worldgen from ThaumcraftWorldGenerator from Thaumcraft4 mod
 
 # `enableMixinWorldGenGreatwoodTrees`
@@ -192,6 +196,10 @@ Reduce cascading worldgen caused CanBlockStay Class from Minenautica (disabled b
 # `enableMixinBiomeGenKelpForest`
 
 Reduce cascading worldgen caused BiomeGenKelpForest Class from Minenautica (disabled by default cause issues)
+
+# `enableMixinWorldGenNori`
+
+Fix cascading worldgen caused by WorldGenNori Class from Master Chef mod
 
 # `enableMixinVentGeneratorSingle`
 
