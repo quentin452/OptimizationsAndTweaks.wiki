@@ -91,6 +91,10 @@ Fix some cascading worldgen from Pams Harvestcraft mod
 
 # `enableMixinFixCascadingFromWorldGenBrassTree`
 
+Fix Some Cascading Worldgen caused by NetherWorldGen Class from Gany's Nether mod
+
+# `enableMixinNetherWorldGenGanys`
+
 Fix some cascading worldgen from Steamcraft2 mod
 
 # `enableMixinFixCascadingWorldGenFromThaumcraftWorldGenerator`
@@ -168,6 +172,10 @@ Fix null crash from thaumcraft from ScanManager class
 # `enableMixinRagdollCorpse`
 
 Fix a null crash when exiting world from Ragdoll Corpse mod
+
+# `enableMixinKeyHandlerTHAUMREV`
+
+Fix null crash caused by KeyHandler from Thaumic Revelation
 
 # `enableMixinopisProfilerEvent`
 
