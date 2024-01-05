@@ -264,3 +264,7 @@ Fix a crash caused by ColoredIron Class from Colored iron mod
 # `enableMixinEntityRegistererOreSpiders`
 
 Fix a crash caused by EntityRegistererOreSpiders Class from Ore Spiders mod
+
+# `enableMixinTinkerGears`
+
+Fix https://github.com/quentin452/privates-minecraft-modpack/issues/905 caused by Tinkersconstruct
