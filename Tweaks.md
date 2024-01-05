@@ -80,3 +80,7 @@ Add a config to change BiomeID from DisasterCraft mod
 # `enableMixinAddConfigForDisastercraft`
 
 Disable recipes viewer from NeiHandlerPackagedAuto class to reduce ram usage (Packaged Auto mod)
+
+# `enableMixinGrimModule`
+
+Remove Grim3212 Version Checker to prevent https://github.com/quentin452/privates-minecraft-modpack/issues/903
