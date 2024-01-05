@@ -84,3 +84,23 @@ Disable recipes viewer from NeiHandlerPackagedAuto class to reduce ram usage (Pa
 # `enableMixinGrimModule`
 
 Remove Grim3212 Version Checker to prevent https://github.com/quentin452/privates-minecraft-modpack/issues/903
+
+# `enableMixinLocalizationUpdater`
+
+Disable LocalizationUpdater from RemoteIO
+
+# `disableBirdNestVersionChecker`
+
+Disable Version Check from Bird Nests
+
+# `enableMixinCOFHCORE`
+
+Disable Version Check from COFHCORE
+
+# `enableMixinCloudChecking`
+
+Disable Version Check from WEATHER CARPET
+
+# `enableMixinMAMClientProxy`
+
+Disable DevCape Rendering register from Myth and Monsters
