@@ -221,6 +221,14 @@ Fix an infinite loop during worldgen caused by AcademyGenerator Class from Fossi
 
 Fix cascading worldgens caused by GOBLINWorldGenGVillage1 Class from Goblin mod
 
+# `enableMixinGOBLINWorldGenFireplace`
+
+Fix cascading worldgens caused by GOBLINWorldGenFireplace Class from Goblin mod
+
+# `enableMixinGOBLINWorldGenHuts`
+
+Fix cascading worldgens caused by GOBLINWorldGenHuts Class from Goblin mod
+
 # `enableMixinMAMWorldGenerator`
 
 Fix cascading worldgens caused by MAMWorldGenerator Class from Mythic And Monster mod (By rewriting the worldgen code by using Recurrent Complex) need recurrent complex (the mixin will not be applied if Recurrent complex and Mythic and monster are not present
