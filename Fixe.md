@@ -225,6 +225,24 @@ Fix cascading worldgens caused by GOBLINWorldGenFireplace Class from Goblin mod
 
 Fix cascading worldgens caused by GOBLINWorldGenHuts Class from Goblin mod
 
+
+
+# `enableMixinWorldGenMassiveTree`
+
+Fix cascading worldgens caused by WorldGenMassiveTree Class from Minefactory Reloaded mod
+
+
+# `enableMixinWorldGenTreeBlackWattle`
+
+Fix cascading worldgens caused by WorldGenTreeBlackWattle Class from ObsGreenery mod
+
+
+# `enableMixinWorldGenTreeBase`
+
+Fix cascading worldgens caused by WorldGenTreeBase Class from ObsGreenery mod
+
+
+
 # `enableMixinMAMWorldGenerator`
 
 Fix cascading worldgens caused by MAMWorldGenerator Class from Mythic And Monster mod (By rewriting the worldgen code by using Recurrent Complex) need recurrent complex (the mixin will not be applied if Recurrent complex and Mythic and monster are not present
