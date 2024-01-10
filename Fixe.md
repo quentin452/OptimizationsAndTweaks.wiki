@@ -41,10 +41,6 @@ Fix some cascading worldgen caused by WorldGenRuins Class from Atum mod
 
 Fix some cascading worldgen caused by StringPopulate Class from Buildcraft mod
 
-# `enableMixinHiveDecorator`
-
-Fix some cascading worldgen caused by HiveDecorator Class from Forestry mod
-
 # `enableMixinWorldGenCandelilla`
 
 Fix some cascading worldgen caused by GardenStuff mod
