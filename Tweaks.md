@@ -104,3 +104,7 @@ Disable Version Check from WEATHER CARPET
 # `enableMixinMAMClientProxy`
 
 Disable DevCape Rendering register from Myth and Monsters
+
+# `enableMixinUpdateCheckThreadCOFH `
+
+Disable Update Check from COFH CORE/Mod That require Cofh core
