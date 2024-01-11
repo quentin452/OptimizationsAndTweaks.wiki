@@ -473,3 +473,27 @@ Optimize ThaumcraftHelper class From Extra Utilities
 # `enableMixinBlockBreakingRegistry`
 
 Optimize BlockBreakingRegistry class From Extra Utilities
+
+# `enableMixinBiomeGenBase`
+
+Optimize BiomeGenBase class 
+
+# `enableMixinChunkProviderGenerate`
+
+Optimize ChunkProviderGenerate class 
+
+# `enableMixinCompressedStreamTools`
+
+Optimize CompressedStreamTools class 
+
+# `enableMixinBlockGrass`
+
+Optimize BlockGrass class 
+
+# `enableMixinEnchantmentHelper`
+
+Optimize EnchantmentHelper class 
+
+# `enableMixinStructureGeneratorBaseMM`
+
+Optimize StructureGeneratorBase class from Mowzie's Mobs mod
