@@ -275,6 +275,10 @@ Fix cascading worldgen caused by WorldGeneratorAdv Class from Netherlicious
 
 Fix cascading worldgen caused by CrystalFormationHangingBig Class from Netherlicious
 
+# `enableMixinTarGenerator`
+
+Fix some cascading worldgen caused by TarGenerator Class from Fossil and Archeology Revivals
+
 # `enableMixinRuptureSpike`
 
 Fix cascading worldgen caused by RuptureSpike Class from Netherlicious
