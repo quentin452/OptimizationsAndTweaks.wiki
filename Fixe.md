@@ -306,3 +306,7 @@ Fix https://github.com/quentin452/privates-minecraft-modpack/issues/905 caused b
 # `enableMixinEntityHamster`
 
 Fix java.lang.Integer cannot be cast to java.lang.Byte caused by Hamsterific Restored mod
+
+# `enableMixinPPAPEventHandler`
+
+Fix null crashes caused by PPAPEventHandler from PPAP mod
