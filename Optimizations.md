@@ -497,3 +497,11 @@ Optimize EnchantmentHelper class
 # `enableMixinStructureGeneratorBaseMM`
 
 Optimize StructureGeneratorBase class from Mowzie's Mobs mod
+
+# `enableMixinStitcher`
+
+Optimize Stitcher class
+
+# `enableMixinMathHelper`
+
+Optimize MathHelper class
