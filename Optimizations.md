@@ -505,3 +505,16 @@ Optimize Stitcher class
 # `enableMixinMathHelper`
 
 Optimize MathHelper class
+
+# `enableTidyChunkBackport`
+
+Tidy Chunk Backport feature(EntityItem remover at first chunk generation to reduce tps lags)
+
+
+# `TidyChunkBackportPostTick`
+
+Tidy Chunk Backport Number of ticks post chunk generation to check for EntityItems , 20 tick = 1 seconde
+
+# `enableTidyChunkBackportDebugger`
+
+Tidy Chunk Backport debugger
