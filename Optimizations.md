@@ -525,3 +525,15 @@ Tidy Chunk Backport debugger
 # `enableMixinMapGenStructure`
 
 "Optimize MapGenStructure Class from Vanilla
+
+# `enableMixinBlockFluidClassic`
+
+"Optimize BlockFluidClassic Class from Vanilla
+
+# `enableMixinPFQueue`
+
+"Optimize PFQueue Class from CoroUtil
+
+# `enableMixinZAUtil`
+
+"Optimize ZAUtil Class from Zombie Awareness mod
