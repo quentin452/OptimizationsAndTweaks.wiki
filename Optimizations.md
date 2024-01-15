@@ -224,7 +224,7 @@ Optimize RandomPositionGenerator class
 
 # `enableMixinNBTTagCompound`
 
-- optimize MNBTTagCompound Class 
+- optimize MNBTTagCompound Class (not injected if DragonAPI is installed)
 
 # `enableMixinTextureManager
 
