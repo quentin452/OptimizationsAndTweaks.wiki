@@ -510,7 +510,6 @@ Optimize MathHelper class
 
 Tidy Chunk Backport feature(EntityItem remover at first chunk generation to reduce tps lags)
 
-
 # `TidyChunkBackportPostTick`
 
 Tidy Chunk Backport Number of ticks post chunk generation to check for EntityItems , 20 tick = 1 seconde
@@ -518,3 +517,7 @@ Tidy Chunk Backport Number of ticks post chunk generation to check for EntityIte
 # `enableTidyChunkBackportDebugger`
 
 Tidy Chunk Backport debugger
+
+# `enableMixinEntitySwimming`
+
+"Optimize EntitySwimming Class from Animal Plus
