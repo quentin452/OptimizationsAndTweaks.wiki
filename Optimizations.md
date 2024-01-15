@@ -521,3 +521,7 @@ Tidy Chunk Backport debugger
 # `enableMixinEntitySwimming`
 
 "Optimize EntitySwimming Class from Animal Plus
+
+# `enableMixinMapGenStructure`
+
+"Optimize MapGenStructure Class from Vanilla
