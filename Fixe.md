@@ -279,6 +279,18 @@ Fix cascading worldgen caused by WorldGeneratorAdv Class from Netherlicious
 
 Fix cascading worldgen caused by CrystalFormationHangingBig Class from Netherlicious
 
+# `enableMixinObsidianChestGenerator`
+
+Fix Some Cascading Worldgen caused by ObsidianChestGenerator Class from SGS Treasure mod
+
+# `enableMixinPlansProcessor`
+
+Fix Some Cascading Worldgen caused by PlansProcessor Class from SGS Treasure mod
+
+# `enableMixinWorldUtilSGSTREASURE`
+
+"Fix Some Cascading Worldgen caused by WorldUtilSGSTREASURE Class from SGS Treasure mod
+
 # `enableMixinTarGenerator`
 
 Fix some cascading worldgen caused by TarGenerator Class from Fossil and Archeology Revivals
