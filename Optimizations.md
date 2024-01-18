@@ -312,7 +312,7 @@ Optimize CodecIBXM Class.
 
 # `enableMixinEntityRenderer`
 
-Optimize EntityRenderer Class.(avoided from injected if fastcraft or optifine is present)
+Optimize EntityRenderer Class.(avoided from injected if fastcraft or optifine or alfheim is present)
 
 # `enableMixinModelRenderer`
 
@@ -476,7 +476,7 @@ Optimize BlockBreakingRegistry class From Extra Utilities
 
 # `enableMixinBiomeGenBase`
 
-Optimize BiomeGenBase class 
+Optimize BiomeGenBase class (not injected if DRAGONAPI or Alfheim is installed)
 
 # `enableMixinChunkProviderGenerate`
 
@@ -524,7 +524,7 @@ Tidy Chunk Backport debugger
 
 # `enableMixinMapGenStructure`
 
-"Optimize MapGenStructure Class from Vanilla
+"Optimize MapGenStructure Class from Vanilla (not injected if DragonAPI is present)
 
 # `enableMixinBlockFluidClassic`
 
