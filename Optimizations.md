@@ -537,3 +537,7 @@ Tidy Chunk Backport debugger
 # `enableMixinZAUtil`
 
 "Optimize ZAUtil Class from Zombie Awareness mod
+
+# `enableMixinAutomagyEventHandler`
+
+"Optimize AutomagyEventHandler Class from Automagy mod
