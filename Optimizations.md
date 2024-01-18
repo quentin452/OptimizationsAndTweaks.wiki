@@ -541,3 +541,7 @@ Tidy Chunk Backport debugger
 # `enableMixinAutomagyEventHandler`
 
 "Optimize AutomagyEventHandler Class from Automagy mod
+
+# `enableMixinNoiseGeneratorImproved`
+
+"Optimize NoiseGeneratorImproved Class from vanilla
