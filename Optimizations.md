@@ -545,3 +545,7 @@ Tidy Chunk Backport debugger
 # `enableMixinNoiseGeneratorImproved`
 
 "Optimize NoiseGeneratorImproved Class from vanilla
+
+# `enableMixinWorldType`
+
+"Optimize WorldType Class from vanilla
