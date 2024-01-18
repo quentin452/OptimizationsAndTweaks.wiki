@@ -244,23 +244,23 @@ Optimize RandomPositionGenerator class
 
 # `enableMixinMinecraftServer`
 
-TODO : Optimize MinecraftServer
+Optimize MinecraftServer
 
 # `enableMixinThreadedFileIOBase`
 
-TODO : Optimize ThreadedFileIOBase
+Optimize ThreadedFileIOBase
 
 # `enableMixinDedicatedServer`
 
-TODO : Optimize DedicatedServer
+Optimize DedicatedServer
 
 # `enableMixinFMLClientHandler`
 
-TODO : Optimize FMLClientHandler
+Optimize FMLClientHandler
 
 # `enableMixinFMLServerHandler`
 
-TODO : Optimize FMLServerHandler
+Optimize FMLServerHandler
 
 # `enableMixinMinecraft`
 
@@ -268,15 +268,15 @@ Optimize Minecraft(avoided from inject if falsetweaks is enabled, causing crashe
 
 # `enableMixinMinecraftServerGui`
 
-TODO : Optimize MinecraftServerGui
+Optimize MinecraftServerGui
 
 # `enableMixinSaveFormatOld`
 
-TODO : Optimize SaveFormatOld
+Optimize SaveFormatOld
 
 # `enableMixinWorldServer`
 
-TODO : Optimize WorldServer
+Optimize WorldServer (not injected if lag googles is installed)
 
 # `enableMixinUtils`
 
@@ -549,3 +549,7 @@ Tidy Chunk Backport debugger
 # `enableMixinWorldType`
 
 "Optimize WorldType Class from vanilla
+
+# `enableMixinExtendedBlockStorage`
+
+"Optimize ExtendedBlockStorage Class from vanilla(Code is mostly disabled for now because cause TPS overhead)
