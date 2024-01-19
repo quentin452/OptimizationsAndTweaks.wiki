@@ -338,3 +338,7 @@ Tweak BlockBuildCraftFluid class from Buildcraft (removed fire propagation on th
 # `enableMixinEntityMob`
 
 Try fixing ghost cascading worldgens caused by EntityMob from vanilla
+
+# `enableMixinMobSpawnerGoblinLogic`
+
+Fix NoSuchMethodError caused by MobSpawnerGoblinlogic from Goblin mod
