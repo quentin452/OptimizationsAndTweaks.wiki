@@ -356,9 +356,9 @@ Optimize EntityDarkMiresi Class.
 
 # `enableMixinPathFinder`
 
-Optimize PathFinder Class.(Should reduce getBlock overhead caused by func_82565_a)
+Optimize PathFinder/PathPoint Class
 
-# `enableMixinWorldGenMinable`
+# `enablePathfinderOptimizations`
 
 Optimize WorldGenMinable Class.
 
@@ -561,3 +561,15 @@ Optimize World Class(Require enableMixinChunkCoordIntPair)
 # `enableMixinChunkCoordIntPair
 
 Optimize ChunkCoordIntPair Class(Required by enableMixinWorld)
+
+# `enableMixinLongHashMap
+
+Optimize LongHashMap Class
+
+# `enableMixinIntHashMap
+
+Optimize IntHashMap Class
+
+# `enableMixinObjectIntIdentityMap
+
+Optimize ObjectIntIdentityMap Class
