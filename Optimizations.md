@@ -553,3 +553,11 @@ Tidy Chunk Backport debugger
 # `enableMixinExtendedBlockStorage`
 
 "Optimize ExtendedBlockStorage Class from vanilla(Code is mostly disabled for now because cause TPS overhead)
+
+# `enableMixinWorld
+
+Optimize World Class(Require enableMixinChunkCoordIntPair)
+
+# `enableMixinChunkCoordIntPair
+
+Optimize ChunkCoordIntPair Class(Required by enableMixinWorld)
