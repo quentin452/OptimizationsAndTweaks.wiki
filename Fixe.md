@@ -342,3 +342,7 @@ Try fixing ghost cascading worldgens caused by EntityMob from vanilla
 # `enableMixinMobSpawnerGoblinLogic`
 
 Fix NoSuchMethodError caused by MobSpawnerGoblinlogic from Goblin mod
+
+# `enableMixinFantasticEvents`
+
+Fix Cascading worldgen caused by FantasticEvents class from Fantastic Fish mod
