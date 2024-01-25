@@ -346,3 +346,7 @@ Fix NoSuchMethodError caused by MobSpawnerGoblinlogic from Goblin mod
 # `enableMixinFantasticEvents`
 
 Fix Cascading worldgen caused by FantasticEvents class from Fantastic Fish mod
+
+# `enableMixinBlockFluidBase`
+
+Try Fixing ClassCastException net.minecraft.block.BlockStaticLiquid cannot be cast to net.minecraftforge.fluids.BlockFluidBase
