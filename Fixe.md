@@ -351,8 +351,6 @@ Fix Cascading worldgen caused by FantasticEvents class from Fantastic Fish mod
 
 Try Fixing ClassCastException net.minecraft.block.BlockStaticLiquid cannot be cast to net.minecraftforge.fluids.BlockFluidBase
 
-
-
 # `enableMixinForgeChunkManager`
 
 Fix Concurrent Modification Exceptions caused by ForgeChunkManager(You should never disable this,if its disabled it can cause large issues caused by threading)
