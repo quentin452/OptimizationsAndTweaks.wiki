@@ -569,7 +569,3 @@ Optimize LongHashMap Class
 # `enableMixinIntHashMap
 
 Optimize IntHashMap Class
-
-# `enableMixinObjectIntIdentityMap
-
-Optimize ObjectIntIdentityMap Class
