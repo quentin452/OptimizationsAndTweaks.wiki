@@ -5,18 +5,6 @@
 
 This list is a list that show Embedded library in the mod
 
-Multithreaded and optimized noise algorythme
-
-UNDER DEV :
-
-- NoiseGeneratorImprovedMultithread
-- NoiseGeneratorOctavesMultithread
-- NoiseGeneratorPerlinMultithread
-- NoiseGeneratorSimplexMultithread
-
-- ChunkProviderGenerateTwo
-
-
 Apache 3 FastMath : 
 
 https://github.com/apache/commons-math
