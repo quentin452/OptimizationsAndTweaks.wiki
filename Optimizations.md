@@ -356,7 +356,7 @@ Optimize EntityDarkMiresi Class.
 
 # `enableMixinPathFinder`
 
-Optimize PathFinder/PathPoint Class
+Optimize PathFinder/PathPoint/PathNavigate Classes
 
 # `enablePathfinderOptimizations`
 
