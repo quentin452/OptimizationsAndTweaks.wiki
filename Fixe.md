@@ -362,3 +362,7 @@ Fix Concurrent Modification Exceptions caused by AnvilChunkLoader(You should nev
 # `enableMixinGLDebug`
 
 Fix Stack overflow crash when angelica is loaded by disabling some methods from GLDebug class from angelica
+
+# `enableMixinHUDCaching`
+
+Fix Invalid framebuffer operation (1286) caused by Hud Caching from angelica mod
