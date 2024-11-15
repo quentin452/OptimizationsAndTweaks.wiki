@@ -23,7 +23,7 @@ Fix tps lags caused by Leaves from Thaumcraft4
 
 # `enableMixinPatchSpawnerAnimals`
 
-Should reduce tps lags from SpawnerAnimals class especially on VoidWorld
+Use Threads for mob spawning
 
 # `enableMixinPatchBiomeGenMagicalForest`
 
