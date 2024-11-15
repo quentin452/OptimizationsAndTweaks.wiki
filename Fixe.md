@@ -363,6 +363,10 @@ Fix Stack overflow crash when angelica is loaded by disabling some methods from 
 
 Fix Invalid framebuffer operation (1286) caused by Hud Caching from angelica mod
 
-# `MixinClientProxy`
+# `enableMixinClientProxy`
 
 Fix "java.lang.NullPointerException: Unexpected error" caused by onKeypress from ClientProxy class from Angelica Mod
+
+# `enableMixinDeepslateOreRegistry`
+
+Fix NULL Crash on startup from the init method of DeepslateOreRegistry from Et Futurum Requiem with bad mods installed
