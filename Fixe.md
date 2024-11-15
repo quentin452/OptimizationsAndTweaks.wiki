@@ -358,3 +358,7 @@ Fix Concurrent Modification Exceptions caused by ForgeChunkManager(You should ne
 # `enableMixinAnvilChunkLoader`
 
 Fix Concurrent Modification Exceptions caused by AnvilChunkLoader(You should never disable this,if its disabled it can cause large issues caused by threading)
+
+# `enableMixinGLDebug`
+
+Fix Stack overflow crash when angelica is loaded by disabling some methods from GLDebug class from angelica
