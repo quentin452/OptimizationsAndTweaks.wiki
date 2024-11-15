@@ -276,7 +276,7 @@ Optimize SaveFormatOld
 
 # `enableMixinWorldServer`
 
-Optimize WorldServer (not injected if lag googles is installed)
+Optimize WorldServer (not injected if lag googles is installed) , call every 4 ticks findChunksForSpawning instead of 1
 
 # `enableMixinUtils`
 
