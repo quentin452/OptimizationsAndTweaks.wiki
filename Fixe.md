@@ -370,3 +370,7 @@ Fix "java.lang.NullPointerException: Unexpected error" caused by onKeypress from
 # `enableMixinDeepslateOreRegistry`
 
 Fix NULL Crash on startup from the init method of DeepslateOreRegistry from Et Futurum Requiem with bad mods installed
+
+# `enableMixinNetHandlerPlayClient`
+
+Try to fix Default value cannot be lower than minimum value! + Fix Server attempted to spawn an unknown entity caused by thread unsafety from NetHandlerPlayClient class
