@@ -484,7 +484,7 @@ Optimize ChunkProviderGenerate class
 
 # `enableMixinCompressedStreamTools`
 
-Optimize CompressedStreamTools class 
+Optimize CompressedStreamTools class  (CAN CAUSE CRASHES CAUSED BY GZIPInputStream2) so disabled by default
 
 # `enableMixinBlockGrass`
 
