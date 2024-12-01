@@ -355,14 +355,6 @@ Fix Concurrent Modification Exceptions caused by ForgeChunkManager(You should ne
 
 Fix Concurrent Modification Exceptions caused by AnvilChunkLoader(You should never disable this,if its disabled it can cause large issues caused by threading)
 
-# `enableMixinGLDebug`
-
-Fix Stack overflow crash when angelica is loaded by disabling some methods from GLDebug class from angelica
-
-# `enableMixinHUDCaching`
-
-Fix Invalid framebuffer operation (1286) caused by Hud Caching from angelica mod
-
 # `enableMixinClientProxy`
 
 Fix "java.lang.NullPointerException: Unexpected error" caused by onKeypress from ClientProxy class from Angelica Mod
