@@ -370,3 +370,15 @@ Try to fix Default value cannot be lower than minimum value! + Fix Server attemp
 # `enableMixinXCEntityGod`
 
 Fix Entity God From XTractCraft Causing Crash On Servers (by disabling his boss bar)
+
+# `enableMixinVillageRoad`
+
+Fix infinite loop when generating roads from farlanders village
+
+# `enableMixinWorldChunkManagerTorment`
+
+Fix compat between witchery dimensions and endlessids
+
+# `enableMixinCullTask`
+
+Seem thats fix [#936](https://github.com/quentin452/OptimizationsAndTweaks/issues/936) from privates-minecraft-modpack git
