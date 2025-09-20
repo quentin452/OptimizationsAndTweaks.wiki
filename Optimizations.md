@@ -21,10 +21,6 @@ Greatly reduce tps lags caused by BlockLeaves especially on large modpacks
 
 Fix tps lags caused by Leaves from Thaumcraft4
 
-# `enableMixinPatchSpawnerAnimals`
-
-Use Threads for mob spawning (Reduce tps lags caused by SpawnerAnimals(Can reduce spawn speed of entities)(Require MixinChunk)) disabled by default (DANGEROUS AND BUGGED)
-
 # `enableMixinPatchBiomeGenMagicalForest`
 
 Should reduce tps lags during generation of MagicalForest biome from Thaumcraft4
@@ -150,10 +146,6 @@ Reduce tps lags caused by EntitySasori2 from Akatsuki mod
 
 Reduce tps lags caused by PuppetKadz from Akatsuki mod
 
-# `enableMixinChunk`
-
-Reduce tps lags caused by Chunk from minecraft(prevented of inject if Blendtronic is present) make two crashes if injected with it
-
 # `enableMixinBlockGrass`
 
 Reduce tps lags caused by BlockGrassfrom minecraft 
@@ -173,10 +165,6 @@ remove uneccesary lock in DataWatcher class that making lags
 # `enableMixinEntityUpdate`
 
 Optimize EntityLivingBase class
-
-# `enableMixinChunkProviderServer`
-
-Optimize ChunkProviderServer class
 
 # `enableMixinEntityAIAttackOnCollide`
 
@@ -473,10 +461,6 @@ Optimize BlockBreakingRegistry class From Extra Utilities
 # `enableMixinBiomeGenBase`
 
 Optimize BiomeGenBase class (not injected if DRAGONAPI or Alfheim is installed)
-
-# `enableMixinChunkProviderGenerate`
-
-Optimize ChunkProviderGenerate class 
 
 # `enableMixinCompressedStreamTools`
 
