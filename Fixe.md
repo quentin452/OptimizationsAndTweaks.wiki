@@ -374,3 +374,7 @@ Fix compat between witchery dimensions and endlessids
 # `enableMixinCullTask`
 
 Seem thats fix [#936](https://github.com/quentin452/OptimizationsAndTweaks/issues/936) from privates-minecraft-modpack git
+
+# `enableMixinDungeonGeneratorChromaticraft`
+
+Add a cache to DungeonGenerator from Chromaticraft to avoid reloading the dungeon every time from file
