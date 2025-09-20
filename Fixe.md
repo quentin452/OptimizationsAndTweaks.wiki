@@ -347,14 +347,6 @@ Fix NoSuchMethodError caused by MobSpawnerGoblinlogic from Goblin mod
 
 Fix Cascading worldgen caused by FantasticEvents class from Fantastic Fish mod
 
-# `enableMixinForgeChunkManager`
-
-Fix Concurrent Modification Exceptions caused by ForgeChunkManager(You should never disable this,if its disabled it can cause large issues caused by threading)
-
-# `enableMixinAnvilChunkLoader`
-
-Fix Concurrent Modification Exceptions caused by AnvilChunkLoader(You should never disable this,if its disabled it can cause large issues caused by threading)
-
 # `enableMixinClientProxy`
 
 Fix "java.lang.NullPointerException: Unexpected error" caused by onKeypress from ClientProxy class from Angelica Mod
