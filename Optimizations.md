@@ -62,10 +62,6 @@ Optimize EntityZombie class
 
 Optimize EntityAnimal
 
-# `enableMixinOpenGlHelper`
-
-Optimize OpenGlHelper
-
 # `enableMixinRenderManager`
 
 Optimize RenderManager(prevented of inject if skinport mod is loaded to prevent weird skin bug)
