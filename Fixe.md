@@ -378,3 +378,7 @@ Seem thats fix [#936](https://github.com/quentin452/OptimizationsAndTweaks/issue
 # `enableMixinDungeonGeneratorChromaticraft`
 
 Add a cache to DungeonGenerator from Chromaticraft to avoid reloading the dungeon every time from file and recalculating every times Noises
+
+# `enableMixinEntityManager`
+
+Fix entity name collisions between Orespawn and Animals+ mods
