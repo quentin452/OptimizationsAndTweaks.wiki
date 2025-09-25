@@ -382,3 +382,7 @@ Add a cache to DungeonGenerator from Chromaticraft to avoid reloading the dungeo
 # `enableMixinEntityManager`
 
 Fix entity name collisions between Orespawn and Animals+ mods
+
+# 'enableMixinTreasureBiomeDictionary`
+
+Fix incompat between SGS Treasure mod and lwjgl3ify
