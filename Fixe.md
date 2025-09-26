@@ -390,3 +390,7 @@ Fix incompat between SGS Treasure mod and lwjgl3ify
 # 'enableMixinEntityPlayer'
 
 Fixed player-thrown items being incorrectly removed during chunk generation
+
+# 'enableMixinGoblinClientProxy'
+
+Fix Goblin mod is incorrectly setting nametag range and so made all tags to be invisible
