@@ -383,14 +383,14 @@ Add a cache to DungeonGenerator from Chromaticraft to avoid reloading the dungeo
 
 Fix entity name collisions between Orespawn and Animals+ mods
 
-# 'enableMixinTreasureBiomeDictionary`
+# `enableMixinTreasureBiomeDictionary`
 
 Fix incompat between SGS Treasure mod and lwjgl3ify
 
-# 'enableMixinEntityPlayer'
+# `enableMixinEntityPlayer`
 
 Fixed player-thrown items being incorrectly removed during chunk generation
 
-# 'enableMixinGoblinClientProxy'
+# `enableMixinGoblinClientProxy`
 
 Fix Goblin mod is incorrectly setting nametag range and so made all tags to be invisible
