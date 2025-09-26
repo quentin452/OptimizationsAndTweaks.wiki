@@ -386,3 +386,7 @@ Fix entity name collisions between Orespawn and Animals+ mods
 # 'enableMixinTreasureBiomeDictionary`
 
 Fix incompat between SGS Treasure mod and lwjgl3ify
+
+# 'enableMixinEntityPlayer'
+
+Fixed player-thrown items being incorrectly removed during chunk generation
