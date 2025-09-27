@@ -112,3 +112,7 @@ Disable Update Check from COFH CORE/Mod That require Cofh core
 # `enableMixinmcreator_ununquadiumLand`
 
 Add a config to change DimensionId from Ununquadium Land Mod
+
+# `enableCreateConfigurableOresForSpiritOres`
+
+Add a config to generate or not ores from spirit ores mod
