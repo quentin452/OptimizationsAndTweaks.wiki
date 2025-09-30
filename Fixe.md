@@ -399,3 +399,7 @@ Fix Goblin mod is incorrectly setting nametag range and so made all tags to be i
 # `enableMixinTileEntityRendererDispatcher`
 
 Fix concurrent modification exception from TileEntityRendererDispatcher
+
+# `enableMixinAtumWeightedLootSet`
+
+Fix enchantment npe from Atum mod (AtumWeightedLootSet)"
