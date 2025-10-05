@@ -403,3 +403,12 @@ Fix concurrent modification exception from TileEntityRendererDispatcher
 # `enableMixinAtumWeightedLootSet`
 
 Fix enchantment npe from Atum mod (AtumWeightedLootSet)"
+
+# `enableEternalFrostMobSpawningFix`
+
+Fix eternalfrost mob spawners
+
+
+# `enableEternalFrostClassCastExceptionFix`
+
+Fix eternalfrost ClassCastException crash
