@@ -146,10 +146,6 @@ Reduce tps lags caused by EntitySasori2 from Akatsuki mod
 
 Reduce tps lags caused by PuppetKadz from Akatsuki mod
 
-# `enableMixinBlockGrass`
-
-Reduce tps lags caused by BlockGrassfrom minecraft 
-
 # `enableMixinNibbleArray`
 
 Optimize abit NibbleArray performances
