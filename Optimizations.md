@@ -226,10 +226,6 @@ Optimize RandomPositionGenerator class
 
 - optimize CommonProxy Class from catwalks2(prevented of inject if you use the original version of catwalk2) this mixin only work with the GTNH fork
 
-# `enableMixinMinecraftServer`
-
-Optimize MinecraftServer
-
 # `enableMixinThreadedFileIOBase`
 
 Optimize ThreadedFileIOBase
