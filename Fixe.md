@@ -181,22 +181,6 @@ Fix a null crash when terminating profiler from Opis mod when using bad mods????
 
 Fix a null crash when openning manual from some mods if witchery and ars magica are present by disabling a behavior in witchery?????
 
-# `enableMixinCommonProxyRunicDungeons`
-
-Fix crash caused by already registered Entity id if Minenautica + Runic dungeons are installed in some modpacks (require ConfigHelper to inject the mixin)
-
-# `enableMixinEntityChocolateCreeper`
-
-Fix crash caused by already registered Entity id if ELIJAHSCHOCOLATEMOD + (Unknown mod) are installed in some modpacks (require ConfigHelper to inject the mixin)
-
-# `enableMixinEldritchEmpireRegistration`
-
-Fix crash caused by already registered Entity id if Eldritch Empire + (Unknown mod) are installed in some modpacks (require ConfigHelper to inject the mixin)
-
-# `enableMixinTooMuchTNT`
-
-Fix crash caused by already registered Entity id if TooMuchTNT + (Unknown mod) are installed in some modpacks (require ConfigHelper to inject the mixin)
-
 # `enableMixinGenerateCoral`
 
 Reduce cascading worldgen caused GenerateCoral Class from Minenautica (disabled by default cause issues)
@@ -311,10 +295,6 @@ Fix cascading worldgen caused by CrystalFormationBig Class from Netherlicious
 
 Fix a crash caused by ColoredIron Class from Colored iron mod
 
-# `enableMixinEntityRegistererOreSpiders`
-
-Fix a crash caused by EntityRegistererOreSpiders Class from Ore Spiders mod
-
 # `enableMixinTinkerGears`
 
 Fix https://github.com/quentin452/privates-minecraft-modpack/issues/905 caused by Tinkersconstruct
@@ -379,10 +359,6 @@ Seem thats fix [#936](https://github.com/quentin452/OptimizationsAndTweaks/issue
 
 Add a cache to DungeonGenerator from Chromaticraft to avoid reloading the dungeon every time from file and recalculating every times Noises
 
-# `enableMixinEntityManager`
-
-Fix entity name collisions between Orespawn and Animals+ mods
-
 # `enableMixinTreasureBiomeDictionary`
 
 Fix incompat between SGS Treasure mod and lwjgl3ify
@@ -408,7 +384,10 @@ Fix enchantment npe from Atum mod (AtumWeightedLootSet)"
 
 Fix eternalfrost mob spawners
 
-
 # `enableEternalFrostClassCastExceptionFix`
 
 Fix eternalfrost ClassCastException crash
+
+# `enableMixinEntityRegistry`
+
+Fix EntityRegistry ids or names conflicts caused by some mods
