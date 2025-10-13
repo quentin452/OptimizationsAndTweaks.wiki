@@ -392,6 +392,10 @@ Fix eternalfrost ClassCastException crash
 
 Fix EntityRegistry ids or names conflicts caused by some mods
 
-# `MixinSalutationClientHandler`
+# `enableMixinSalutationClientHandler`
 
 Fix Stackoverflow caused by Salutation mod on servers"
+
+# `enableMixinWorldHandlerTitan`
+
+Prevent The Titan mod to dispawn mobs from another mods or vanilla unexpectedly"
