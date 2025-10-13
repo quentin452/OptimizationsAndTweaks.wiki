@@ -391,3 +391,7 @@ Fix eternalfrost ClassCastException crash
 # `enableMixinEntityRegistry`
 
 Fix EntityRegistry ids or names conflicts caused by some mods
+
+# `MixinSalutationClientHandler`
+
+Fix Stackoverflow caused by Salutation mod on servers"
