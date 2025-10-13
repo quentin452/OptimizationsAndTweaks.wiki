@@ -541,3 +541,7 @@ Optimize LongHashMap Class
 # `enableMixinIntHashMap
 
 Optimize IntHashMap Class
+
+# `enableMixinExplosion
+
+Optimize Explosion Class
