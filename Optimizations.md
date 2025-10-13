@@ -545,3 +545,7 @@ Optimize IntHashMap Class
 # `enableMixinExplosion
 
 Optimize Explosion Class
+
+# `enableFixLagsCausedByAIFromTitan
+
+Reduce lags caused by minions from Titan mod
