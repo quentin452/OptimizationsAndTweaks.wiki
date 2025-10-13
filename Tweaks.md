@@ -116,3 +116,7 @@ Add a config to change DimensionId from Ununquadium Land Mod
 # `enableCreateConfigurableOresForSpiritOres`
 
 Add a config to generate or not ores from spirit ores mod
+
+# `enableFMLAutoConfirmAfterFirstConfirmation`
+
+Auto-confirm future FML queries after first confirmation
