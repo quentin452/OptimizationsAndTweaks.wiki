@@ -236,7 +236,7 @@ Optimize FMLClientHandler
 
 # `enableMixinFMLServerHandler`
 
-Optimize FMLServerHandler
+Optimize FMLServerHandler X Auto-confirm future FML queries after first confirmation
 
 # `enableMixinMinecraft`
 
