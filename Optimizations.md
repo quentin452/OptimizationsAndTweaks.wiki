@@ -306,10 +306,6 @@ Optimize RenderGlobal Class.(avoided from injected if fastcraft or optifine is p
 
 Optimize TextureUtil Class.
 
-# `enableMixinItemRenderer`
-
-Optimize ItemRenderer Class.
-
 # `enableMixinVec3`
 
 Optimize Vec3 Class.
