@@ -146,10 +146,6 @@ Reduce tps lags caused by EntitySasori2 from Akatsuki mod
 
 Reduce tps lags caused by PuppetKadz from Akatsuki mod
 
-# `enableMixinNibbleArray`
-
-Optimize abit NibbleArray performances
-
 # `enableMixinEventRegistry`
 
 Reduce tps lags caused by MixinEventRegistry from Practical Logistics
@@ -205,14 +201,6 @@ Optimize RandomPositionGenerator class
 # `enableMixinNBTTagCompound`
 
 - optimize MNBTTagCompound Class (not injected if DragonAPI is installed)
-
-# `enableMixinTextureManager
-
-- optimize TextureManager Class 
-
-# `enableMixinFontRenderer`
-
-- optimize FontRenderer Class (Prevented from inject if Optifine or SmoothFont is present)
 
 # `enableMixinBuildCraftConfig`
 
@@ -522,26 +510,22 @@ Tidy Chunk Backport debugger
 
 "Optimize ExtendedBlockStorage Class from vanilla(Code is mostly disabled for now because cause TPS overhead)
 
-# `enableMixinWorld
+# `enableMixinWorld`
 
 Optimize World Class(Require enableMixinChunkCoordIntPair)
 
-# `enableMixinChunkCoordIntPair
+# `enableMixinChunkCoordIntPair`
 
 Optimize ChunkCoordIntPair Class(Required by enableMixinWorld)
 
-# `enableMixinLongHashMap
-
-Optimize LongHashMap Class
-
-# `enableMixinIntHashMap
-
-Optimize IntHashMap Class
-
-# `enableMixinExplosion
+# `enableMixinExplosion`
 
 Optimize Explosion Class
 
-# `enableFixLagsCausedByAIFromTitan
+# `enableFixLagsCausedByAIFromTitan`
 
 Reduce lags caused by minions from Titan mod
+
+# `enablePathFindingOptimizations`
+
+Rust-powered pathfinding optimization for PathFinder (significant performance improvement) (async)
